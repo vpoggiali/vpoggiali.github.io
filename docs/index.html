@@ -30,7 +30,20 @@
 </header>
 <main class="wrap">
 <section id="about">
+<div class="portraits" role="region" aria-roledescription="carousel" aria-label="Photos of Valerio Poggiali">
+<div class="frames">
 <img class="portrait" src="Valerio_web.webp" alt="Valerio Poggiali" width="640" height="640">
+<img class="portrait" src="ferry.webp" alt="Valerio with coffee and a map aboard a ferry" width="800" height="800" aria-hidden="true">
+<img class="portrait" src="courtyard.webp" alt="Valerio seated beside an arched courtyard" width="800" height="800" aria-hidden="true">
+<img class="portrait" src="cafe.webp" alt="Valerio having breakfast at a café" width="800" height="800" aria-hidden="true">
+</div>
+<div class="photo-controls" hidden>
+<button id="photo-play" aria-label="Pause portrait rotation"><span aria-hidden="true"></span></button>
+<button id="photo-prev" aria-label="Previous portrait">←</button>
+<span id="photo-count" aria-live="off">1 / 4</span>
+<button id="photo-next" aria-label="Next portrait">→</button>
+</div>
+</div>
 <div><div class="tag">About me</div><h2>Listening to distant worlds</h2>
 <p>I’m a Senior Research Associate at Cornell University’s Center for Astrophysics and Planetary Science. I earned my PhD at Sapienza University of Rome in 2016.</p>
 <p>My work starts with a practical question. How much can we learn about a landscape from a radio echo? On Titan, a second echo arriving just after the first can mean that a radar pulse has traveled through liquid, bounced off the seafloor and returned to the spacecraft.</p>
@@ -102,7 +115,7 @@
 <p>Senior Research Associate<br>Center for Astrophysics and Planetary Science<br>Department of Astronomy, Cornell University<br>410 Space Science Building, Ithaca, NY</p>
 <div class="heading"><a href="https://astro.cornell.edu/valerio-poggiali">Cornell profile →</a><a href="#home">Back to top ↑</a></div>
 <details><summary>Image credits</summary>
-<p>Portrait · <a href="https://hayesresearchgroup.com/valerio-poggiali/">Hayes Research Group</a><br>Near-infrared mosaics · <a href="https://science.nasa.gov/resource/specular-spectacular/">PIA18432</a> and <a href="https://science.nasa.gov/resource/peering-through-titans-haze/">PIA20016</a> · NASA/JPL-Caltech/University of Arizona/University of Idaho<br>
+<p>Opening portrait · <a href="https://hayesresearchgroup.com/valerio-poggiali/">Hayes Research Group</a><br>Near-infrared mosaics · <a href="https://science.nasa.gov/resource/specular-spectacular/">PIA18432</a> and <a href="https://science.nasa.gov/resource/peering-through-titans-haze/">PIA20016</a> · NASA/JPL-Caltech/University of Arizona/University of Idaho<br>
 Ligeia Mare · <a href="https://science.nasa.gov/resource/vast-ligeia-mare-in-false-color-3/">PIA17031</a> · NASA/JPL-Caltech/ASI/Cornell<br>
 Vid Flumina · <a href="https://www.esa.int/ESA_Multimedia/Images/2016/09/Methane-flooded_canyons_on_Titan">Methane-flooded canyons on Titan</a> · NASA/JPL-Caltech/ASI</p></details>
 </div></footer>
@@ -114,7 +127,7 @@ const views=[
 ];
 let current=0;
 const el=id=>document.getElementById(id);
-document.querySelectorAll('button').forEach((button,i)=>button.onclick=()=>{
+document.querySelectorAll('header figcaption button').forEach((button,i)=>button.onclick=()=>{
  current=(current+(i?1:-1)+views.length)%views.length;
  const [id,sensor,title,url,alt]=views[current];
  el('planet').src=id+'.jpg';
@@ -123,5 +136,47 @@ document.querySelectorAll('button').forEach((button,i)=>button.onclick=()=>{
  el('caption').textContent=title+' →';
  el('caption').href=el('scene').href=url;
 });
+
+// Only rotate portraits while the About gallery is visible.
+const gallery=document.querySelector('.portraits');
+const frames=[...gallery.querySelectorAll('.portrait')];
+const motion=matchMedia('(prefers-reduced-motion: reduce)');
+const play=el('photo-play'), counter=el('photo-count');
+let portrait=0, rotating=!motion.matches, inView=false, timer;
+function showPortrait(step){
+ frames[portrait].setAttribute('aria-hidden','true');
+ portrait=(portrait+step+frames.length)%frames.length;
+ frames[portrait].removeAttribute('aria-hidden');
+ counter.textContent=(portrait+1)+' / '+frames.length;
+}
+function schedule(){
+ clearInterval(timer);
+ play.setAttribute('aria-label',rotating?'Pause portrait rotation':'Start portrait rotation');
+ play.classList.toggle('paused',!rotating);
+ counter.setAttribute('aria-live',rotating?'off':'polite');
+ if(rotating && inView && !document.hidden) timer=setInterval(()=>showPortrait(1),6000);
+}
+function manual(step){
+ rotating=false;
+ schedule();
+ showPortrait(step);
+}
+play.onclick=()=>{rotating=!rotating;schedule()};
+el('photo-prev').onclick=()=>manual(-1);
+el('photo-next').onclick=()=>manual(1);
+gallery.addEventListener('keydown',event=>{
+ if(event.key==='ArrowLeft'||event.key==='ArrowRight'){
+  event.preventDefault();
+  manual(event.key==='ArrowLeft'?-1:1);
+ }
+});
+motion.addEventListener('change',()=>{if(motion.matches){rotating=false;schedule()}});
+document.addEventListener('visibilitychange',schedule);
+gallery.querySelector('.photo-controls').hidden=false;
+schedule();
+new IntersectionObserver(([entry])=>{
+ inView=entry.intersectionRatio>=0.5;
+ schedule();
+},{threshold:0.5}).observe(gallery);
 </script>
 </body></html>
