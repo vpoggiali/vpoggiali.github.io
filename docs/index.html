@@ -11,7 +11,7 @@
 <header>
 <div class="wrap bar">
 <a class="brand" href="#home"><svg width="49" height="42" viewBox="0 0 52 44" fill="none" aria-hidden="true"><g transform="rotate(-33 26 22)" stroke="#efbd7d" stroke-width="1.5"><circle cx="26" cy="22" r="15"/><ellipse cx="26" cy="22" rx="26" ry="6"/><circle cx="44" cy="18" r="2.5" fill="#efbd7d"/></g></svg>Valerio Poggiali</a>
-<nav><a href="#research">Research</a><a href="#papers">Publications</a><a href="#students">Students</a><a href="#contact">Contact</a></nav>
+<nav><a href="#about">About</a><a href="#research">Research</a><a href="#papers">Publications</a><a href="#students">Students</a><a href="#contact">Contact</a></nav>
 </div>
 <div class="wrap hero">
 <div class="intro">
@@ -29,13 +29,21 @@
 </div>
 </header>
 <main class="wrap">
+<section id="about">
+<img class="portrait" src="portrait.jpg" alt="Valerio Poggiali" width="400" height="500">
+<div><div class="tag">About me</div><h2>Listening to distant worlds</h2>
+<p>I’m a Senior Research Associate at Cornell University’s Center for Astrophysics and Planetary Science. I earned my PhD at Sapienza University of Rome in 2016.</p>
+<p>My work starts with a practical question. How much can we learn about a landscape from a radio echo? On Titan, a second echo arriving just after the first can mean that a radar pulse has traveled through liquid, bounced off the seafloor and returned to the spacecraft.</p>
+<p>I develop signal processing techniques to separate closely spaced echoes and use scattering models to estimate surface roughness and electrical properties. I use Monte Carlo simulations to measure how uncertain those estimates are.</p>
+<div class="profilelinks"><a href="https://astro.cornell.edu/valerio-poggiali">Cornell profile →</a><a href="#contact">Get in touch →</a></div>
+</div></section>
 <section id="research">
 <div class="heading"><h2>Research highlights</h2><a href="#papers">Selected publications →</a></div>
 <div class="grid">
 <article><img src="17031.jpg" alt="False-color radar mosaic of Ligeia Mare with a dark sea and branching coastline">
 <div class="tag">Bistatic radar</div>
 <h3>How calm are Titan’s seas?</h3>
-<p>We measured the roughness of Titan’s seas by listening on Earth for radio signals reflected off the liquid. In open water, the typical height variations were just a few millimeters.</p>
+<p>We measured the roughness of Titan’s seas by listening on Earth for radio signals reflected off the liquid. The open seas were remarkably smooth. Near some coasts and straits, we measured surface roughness of up to 5.2 millimeters.</p>
 <a href="https://doi.org/10.1038/s41467-024-49837-2">Read the study →</a></article>
 <article><img src="20016.jpg" alt="A near-infrared view of Titan’s surface through its atmosphere">
 <div class="tag">Surface structure</div>
@@ -45,14 +53,37 @@
 <article><img src="14913.jpg" alt="Orange and blue haze layers along the limb of Titan">
 <div class="tag">Radar altimetry</div>
 <h3>Liquid in the canyons</h3>
-<p>Through Titan’s haze, Cassini detected unusually sharp echoes from the floors of Vid Flumina’s canyons. They revealed smooth liquid surfaces hundreds of meters below the surrounding terrain.</p>
+<p>Through Titan’s haze, Cassini detected unusually sharp echoes from the floors of Vid Flumina’s canyons. They revealed smooth liquid surfaces in canyons 240 to 570 meters deep.</p>
 <a href="https://doi.org/10.1002/2016GL069679">Read the study →</a></article>
 </div>
 </section>
+<section id="spectra">
+<div class="tag">Inside the data &nbsp; / &nbsp; Cassini Radio Science</div>
+<h2>One signal, three seas</h2>
+<div class="split">
+<div>
+<a href="spectra.png" aria-label="Open the four radar spectra at full resolution"><img src="spectra.png" width="685" height="518" loading="lazy" alt="Four spectra with narrow peaks in right-handed (blue) and left-handed (red) circular polarization. Panel a has a stronger blue peak, while the peaks nearly overlap in panel c."></a>
+<div class="credit">Figure 3 from <a href="https://doi.org/10.1038/s41467-024-49837-2">Poggiali et al. (2024)</a>, Nature Communications. Reproduced unchanged under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. <a href="spectra.png">Enlarge figure →</a></div>
+</div>
+<div><p>Cassini transmitted a radio signal toward Titan. Antennas on Earth picked up the reflection. Each peak shows where the reflected power concentrates in frequency. The blue and red traces record the two senses of circular polarization.</p>
+<p>Open a panel below to follow the signal across the seas.</p>
+<details name="sea" open><summary>A &nbsp; Ligeia Mare</summary><p>At an incidence angle of 73.6°, the blue peak rises well above the red. The angle is above the Brewster angle, where one linear component of the reflected wave reaches a minimum.</p></details>
+<details name="sea"><summary>B &nbsp; Northern Kraken Mare</summary><p>Look for the white dot in the radar inset. It marks the point where the sea reflected Cassini’s signal toward Earth. At 63.3°, the blue peak still dominates.</p></details>
+<details name="sea"><summary>C &nbsp; Southern Kraken Mare</summary><p>At 51.6°, the two peaks nearly coincide. This is close to the Brewster angle for the liquid. The way the peak ratio changes with angle helps constrain the liquid’s dielectric constant.</p></details>
+<details name="sea"><summary>D &nbsp; Punga Mare</summary><p>The background is noisier here. During flyby T124, rain near the receiving antenna in Canberra raised the noise level. The weather affecting this measurement was on Earth.</p></details>
+</div></div></section>
+<section id="worlds">
+<div class="tag">Research interests</div><h2>Beyond Titan</h2>
+<div class="grid">
+<div><h3>The Moon</h3><p>Can radar detect an intact lava tube beneath a collapsed channel? I compare echoes from Kaguya’s Lunar Radar Sounder with simulations of echoes from the surrounding terrain.</p></div>
+<div><h3>Venus</h3><p>Did a volcano change between two Magellan passes, or did the radar view it from a different angle? I study how to distinguish surface changes from shifts in viewing geometry.</p></div>
+<div><h3>Europa</h3><p>Could Jupiter’s natural radio emissions illuminate the underside of Europa’s ice shell? I’m interested in whether we can separate a faint reflection from the much stronger direct signal.</p></div>
+</div></section>
 <section id="papers">
 <div class="heading"><h2>Selected publications</h2><a href="https://scholar.google.com/scholar?q=author%3A%22Valerio+Poggiali%22">Google Scholar →</a></div>
 <!-- To add a paper, copy one publication link and update its year, DOI, title and citation. -->
 <a class="paper" href="https://doi.org/10.1029/2025JE009161"><time>2026</time><div>Titan’s Plains Revealed: Evidence for a Layered Surface<small>Fine, Poggiali, Lalich &amp; Hayes · Journal of Geophysical Research: Planets</small></div></a>
+<a class="paper" href="https://doi.org/10.1109/TGRS.2025.3647365"><time>2026</time><div>Characterization of Titan’s Northern Polar Terrains From Inversion of Cassini RADAR Data<small>Mastrogiuseppe et al. · IEEE Transactions on Geoscience and Remote Sensing</small></div></a>
 <a class="paper" href="https://doi.org/10.1038/s41467-024-49837-2"><time>2024</time><div>Surface properties of the seas of Titan as revealed by Cassini mission bistatic radar experiments<small>Poggiali et al. · Nature Communications</small></div></a>
 <a class="paper" href="https://doi.org/10.1029/2020JE006558"><time>2020</time><div>The Bathymetry of Moray Sinus at Titan’s Kraken Mare<small>Poggiali et al. · Journal of Geophysical Research: Planets</small></div></a>
 <a class="paper" href="https://doi.org/10.1109/TGRS.2019.2912575"><time>2019</time><div>High-Resolution Topography of Titan Adapting the Delay/Doppler Algorithm to the Cassini RADAR Altimeter Data<small>Poggiali et al. · IEEE Transactions on Geoscience and Remote Sensing</small></div></a>
@@ -61,7 +92,7 @@
 <section id="students">
 <h2>For students</h2>
 <div><h3>Start with a radar echo</h3><p>In a radar image of Titan, a sea can appear almost black. Point the radar straight down at the same liquid and the echo can be exceptionally bright. What changed? Think about where a smooth surface sends the reflected signal.</p>
-<p>To try working with Cassini observations, explore the data and processing steps from our study of Titan’s plains. If you’re interested in a research project, tell me what you’d like to investigate and what programming or physics experience you have.</p>
+<p>Compare the <a href="#spectra">four measured spectra</a> above. Which observation would you choose to estimate the Brewster angle, and why?</p><p>To try working with Cassini observations, explore the data and processing steps from our study of Titan’s plains. If you’re interested in a research project, tell me what you’d like to investigate and what programming or physics experience you have.</p>
 <a href="https://ecommons.cornell.edu/entities/publication/84d7559d-5660-499e-86f8-5275cd4c83ce">Explore the data and workflow →</a></div>
 </section>
 </main>
@@ -69,8 +100,8 @@
 <div class="heading"><h2>Valerio Poggiali</h2><a href="mailto:vp226@cornell.edu">vp226@cornell.edu →</a></div>
 <p>Senior Research Associate<br>Center for Astrophysics and Planetary Science<br>Department of Astronomy, Cornell University<br>410 Space Science Building, Ithaca, NY</p>
 <div class="heading"><a href="https://astro.cornell.edu/valerio-poggiali">Cornell profile →</a><a href="#home">Back to top ↑</a></div>
-<details><summary>Cassini image credits</summary>
-<p>Near-infrared mosaics · <a href="https://science.nasa.gov/resource/specular-spectacular/">PIA18432</a> and <a href="https://science.nasa.gov/resource/peering-through-titans-haze/">PIA20016</a> · NASA/JPL-Caltech/University of Arizona/University of Idaho<br>
+<details><summary>Image credits</summary>
+<p>Portrait · <a href="https://astro.cornell.edu/valerio-poggiali">Cornell Department of Astronomy</a><br>Near-infrared mosaics · <a href="https://science.nasa.gov/resource/specular-spectacular/">PIA18432</a> and <a href="https://science.nasa.gov/resource/peering-through-titans-haze/">PIA20016</a> · NASA/JPL-Caltech/University of Arizona/University of Idaho<br>
 Ligeia Mare · <a href="https://science.nasa.gov/resource/vast-ligeia-mare-in-false-color-3/">PIA17031</a> · NASA/JPL-Caltech/ASI/Cornell<br>
 Orange and Blue Hazes · <a href="https://science.nasa.gov/resource/orange-and-blue-hazes/">PIA14913</a> · NASA/JPL-Caltech/Space Science Institute</p></details>
 </div></footer>

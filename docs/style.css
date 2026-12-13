@@ -69,3 +69,28 @@ figcaption{bottom:20px;left:0;right:0}button{margin-left:0}
 section,footer{padding:40px 0}.paper{font-size:20px;grid-template-columns:52px 1fr 22px}.paper small{font-size:14px}time{font-size:12px}
 }
 @media(min-width:981px){figure{top:25px}}
+
+#about,.split{display:grid;align-items:center;gap:5%}
+#about{grid-template-columns:23% 1fr}
+.portrait,.split img{display:block;width:100%;height:auto;border-radius:6px}
+.tag+h2{margin:10px 0 25px}
+#about p{margin:12px 0;max-width:78ch}
+.profilelinks{display:flex;gap:28px;margin-top:20px}
+.split{grid-template-columns:51% 44%;align-items:start}
+.split p:first-child{margin-top:0}
+.split details{border-top:1px solid var(--line);padding:13px 0;font-size:16px}
+.split summary{font-weight:600}
+.split details[open] summary{color:var(--rust)}
+.split details p{margin:10px 0 2px}
+.credit{font-size:14px;line-height:1.65;color:#52606b;margin-top:15px}
+#worlds p{margin-bottom:0}
+@media(max-width:980px){
+nav{gap:14px;font-size:14px}
+#about{align-items:start}
+}
+@media(max-width:760px){
+nav{gap:4px;font-size:clamp(11px,3.45vw,15px)}
+#about,.split{grid-template-columns:1fr;gap:22px}
+.portrait{width:130px}
+#worlds .grid{gap:14px}
+}
