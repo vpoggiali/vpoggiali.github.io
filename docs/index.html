@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Valerio Poggiali · Planetary Radar | Cornell University</title>
 <meta name="description" content="Planetary scientist and radar engineer at Cornell University. Research on Titan’s seas, canyons and plains using Cassini radar observations.">
-<link rel="stylesheet" href="style.css?v=portraits2">
+<link rel="stylesheet" href="style.css?v=seas2026">
 </head>
 <body id="home">
 <header>
@@ -14,6 +14,9 @@
 <nav><a href="#about">About</a><a href="#research">Research</a><a href="#papers">Publications</a><a href="#students">Students</a><a href="#contact">Contact</a></nav>
 </div>
 <div class="wrap hero">
+<a class="optical" href="https://science.nasa.gov/saturn/moons/titan/facts/">
+<img src="titan.jpg" width="758" height="766" style="height:auto" alt="Titan’s orange haze in visible light, photographed by Cassini">
+Titan at NASA ↗</a>
 <div class="intro">
 <div class="tag">Cornell University</div>
 <h1>Valerio Poggiali</h1>
@@ -21,10 +24,10 @@
 <p>I use radar echoes to study planetary surfaces, from the depths of Titan’s seas to the layers beneath its plains.</p>
 <div class="links"><a href="#research" class="cta">Explore research <span>↓</span></a><a href="#papers">Publications <span>→</span></a></div>
 </div>
-<figure aria-label="Cassini observations of Titan">
-<a id="scene" href="#research"><img id="planet" src="18432.jpg" alt="Sunlight glints off Titan’s northern seas in a near-infrared view from Cassini."></a>
-<figcaption><div aria-live="polite"><small id="sensor">01 / 03 · CASSINI VIMS</small><br><a id="caption" href="#research">Titan from space →</a></div>
-<div><button aria-label="Previous image">←</button> <button aria-label="Next image">→</button></div></figcaption>
+<figure aria-label="Cassini radar views of Titan" aria-roledescription="carousel">
+<a id="scene" href="#ligeia"><img id="planet" src="17031.jpg" alt="Ligeia Mare’s dark waters and branching coastline in false color"></a>
+<figcaption><div id="slide-label" aria-live="off"><small id="sensor">01 / 03 · CASSINI SAR</small><br><a id="caption" href="#ligeia">Ligeia Mare →</a></div>
+<div><button id="auto" aria-label="Pause radar images">Ⅱ</button><button id="prev" aria-label="Previous image">←</button><button id="next" aria-label="Next image">→</button></div></figcaption>
 </figure>
 </div>
 </header>
@@ -46,25 +49,53 @@
 <div class="profilelinks"><a href="https://astro.cornell.edu/valerio-poggiali">Cornell profile →</a><a href="#contact">Get in touch →</a></div>
 </div></section>
 <section id="research">
-<div class="heading"><h2>Research highlights</h2><a href="#papers">Selected publications →</a></div>
+<div class="heading"><h2>Titan’s seas and rivers</h2><a href="#more">More on Titan ↓</a></div>
 <div class="grid">
-<article id="bathymetry"><img src="17031.jpg" alt="Ligeia Mare’s dark surface and branching coastline in a false-color Cassini SAR mosaic.">
-<div class="tag">Bathymetry</div>
-<h3>How deep is Ligeia Mare?</h3>
-<p>In May 2013, Cassini recorded two echoes over Ligeia Mare. One came from the liquid surface, the other from the seabed. From the delay between them, we traced a depth profile that reached about 160 meters along the spacecraft’s path.</p>
-<a href="https://doi.org/10.1002/2013GL058618">Read the Ligeia Mare study →</a></article>
-<article><img src="20016.jpg" alt="A near-infrared view of Titan’s surface through its atmosphere">
-<div class="tag">Surface structure</div>
-<h3>Beneath Titan’s plains</h3>
-<p>Why do the plains look different when radar views them from different angles? Combining radar images with altimetry, we found evidence for a porous surface above denser, rougher material.</p>
-<a href="https://doi.org/10.1029/2025JE009161">Read the study →</a></article>
-<article id="canyons"><img src="vid-flumina.jpg" alt="Vid Flumina’s branching channels empty into Ligeia Mare on the right.">
-<div class="tag">Radar altimetry</div>
-<h3>Vid Flumina’s flooded canyons</h3>
-<p>The dark lines in this radar image trace channels that flow into Ligeia Mare. Were they dry or filled with liquid? Sharp reflections from the canyon floors revealed smooth liquid surfaces 240 to 570 meters below the canyon rims.</p>
-<a href="https://doi.org/10.1002/2016GL069679">Read Poggiali et al. (2016) →</a></article>
-</div>
-</section>
+<article id="ligeia" data-title="Ligeia Mare">
+<img src="17031.jpg" alt="The dark waters of Ligeia Mare and its branching coastline in false color">
+<div class="tag">Ligeia Mare · Bistatic radar</div>
+<h3>Where rivers meet the sea</h3>
+<p>Cassini sent a radio signal toward Titan and we listened from Earth. Comparing reflections across Ligeia, Kraken and Punga, we found evidence that methane-rich rivers mix with seas containing more ethane. The smoothest water lay out in the open sea.</p>
+<p>Giancorrado Brighi and I extended the analysis to seven smaller northern lakes. All seven appeared rich in methane, with surface roughness below four millimeters.</p>
+<div class="refs">
+<a href="https://doi.org/10.1038/s41467-024-49837-2">Seas · Nature Communications (2024) ↗</a>
+<a href="https://doi.org/10.1029/2025GL117270">Lakes · Brighi et al. (2025) ↗</a>
+<a href="#spectra">Explore the echoes ↓</a>
+<details><summary>In the press</summary>
+<a href="https://news.cornell.edu/stories/2024/07/new-analysis-cassini-data-yields-insights-titans-seas">Cornell Chronicle ↗</a>
+<a href="https://doi.org/10.1016/S0262-4079(24)01346-0">New Scientist · A closer look at Titan’s strange seas ↗</a>
+<a href="https://www.nytimes.com/2021/02/21/science/saturn-titan-moon-exploration.html">The New York Times · Exploring Titan (2021) ↗</a></details>
+</div></article>
+<article id="canyons" data-title="Vid Flumina">
+<img src="vid-flumina.jpg" alt="Vid Flumina’s branching channels empty into Ligeia Mare on the right">
+<div class="tag">Vid Flumina · Altimetry</div>
+<h3>Liquid in the canyons</h3>
+<p>From orbit, a dry channel with a smooth floor can look as dark as a river. When Cassini pointed its radar straight down over Vid Flumina, the echoes were exceptionally sharp. They came from smooth liquid surfaces 240 to 570 meters below the canyon rims.</p>
+<p>In the main channels, the liquid stood at the same level as Ligeia Mare. That match suggests the sea had flooded the lower reaches of the river system.</p>
+<div class="refs"><a href="https://doi.org/10.1002/2016GL069679">Liquid-filled canyons on Titan (2016) ↗</a>
+<details><summary>In the press</summary>
+<a href="https://news.cornell.edu/stories/2016/10/titan-gorges-moon-features-steep-liquid-filled-canyons">Cornell Chronicle · Titan is gorges ↗</a>
+<a href="https://www.nytimes.com/2016/08/13/science/titan-flooded-canyons-saturn.html">The New York Times · Flooded canyons (2016) ↗</a></details>
+</div></article>
+<article id="bathymetry" data-title="Kraken Mare">
+<img src="kraken.jpg" alt="Perspective view of Kraken Mare’s eastern shoreline from Cassini radar">
+<div class="tag">Kraken Mare · Bathymetry</div>
+<h3>Sounding Moray Sinus</h3>
+<p>In Moray Sinus, a bay of Titan’s largest sea, Cassini detected a second echo from the seabed. The delay between echoes gave us a depth of about 85 meters at the deepest point we measured.</p>
+<p>Over the main basin, we lost the bottom echo. If the liquid absorbs radar energy as it does in the bay, the sea there is more than 100 meters deep.</p>
+<div class="refs"><a href="https://doi.org/10.1029/2020JE006558">Moray Sinus · Poggiali et al. (2020) ↗</a>
+<a href="https://news.cornell.edu/stories/2021/01/astronomers-estimate-titans-largest-sea-1000-feet-deep">Cornell Chronicle ↗</a>
+<a href="https://www.nytimes.com/2021/02/21/science/saturn-titan-moon-exploration.html">The New York Times · Titan exploration ↗</a>
+<details><summary>Bathymetry campaign · 2014–2020</summary>
+<p>Marco Mastrogiuseppe and I began with a depth profile reaching 160 meters in Ligeia Mare. We then used simulated echoes to recover lakebed signals and compare how strongly the liquids absorb radar waves.</p>
+<a href="https://doi.org/10.1002/2013GL058618">2014 · Ligeia Mare ↗</a>
+<a href="https://doi.org/10.1109/TGRS.2016.2563426">2016 · Modeling the echoes ↗</a>
+<a href="https://doi.org/10.1016/j.icarus.2017.09.009">2018 · Ontario Lacus ↗</a>
+<a href="https://doi.org/10.1016/j.epsl.2018.05.033">2018 · Punga Mare ↗</a>
+<a href="https://doi.org/10.1038/s41550-019-0714-2">2019 · Small northern lakes ↗</a>
+<a href="https://doi.org/10.1029/2020JE006558">2020 · Kraken Mare ↗</a></details>
+</div></article>
+</div></section>
 <section id="spectra">
 <div class="tag">Inside the data &nbsp; / &nbsp; Cassini Radio Science</div>
 <h2>One signal, three seas</h2>
@@ -80,18 +111,40 @@
 <details name="sea"><summary>C &nbsp; Southern Kraken Mare</summary><p>At 51.6°, the two peaks nearly coincide. This is close to the Brewster angle for the liquid. The way the peak ratio changes with angle helps constrain the liquid’s dielectric constant.</p></details>
 <details name="sea"><summary>D &nbsp; Punga Mare</summary><p>The background is noisier here. During flyby T124, rain near the receiving antenna in Canberra raised the noise level. The weather affecting this measurement was on Earth.</p></details>
 </div></div></section>
-<section id="worlds">
-<div class="tag">Research interests</div><h2>Beyond Titan</h2>
+<section id="more">
+<div class="heading"><h2>More on Titan</h2><a href="#worlds">Beyond Titan ↓</a></div>
 <div class="grid">
-<div><h3>The Moon</h3><p>Can radar detect an intact lava tube beneath a collapsed channel? I compare echoes from Kaguya’s Lunar Radar Sounder with simulations of echoes from the surrounding terrain.</p></div>
-<div><h3>Venus</h3><p>Did a volcano change between two Magellan passes, or did the radar view it from a different angle? I study how to distinguish surface changes from shifts in viewing geometry.</p></div>
-<div><h3>Europa</h3><p>Could Jupiter’s natural radio emissions illuminate the underside of Europa’s ice shell? I’m interested in whether we can separate a faint reflection from the much stronger direct signal.</p></div>
+<article id="plains"><div class="tag">Plains · 2026</div><h3>Beneath Titan’s plains</h3>
+<p>Titan’s most widespread terrain looks different depending on the angle from which we observe it. Anthony Fine and I combined Cassini radar images with echoes recorded looking straight down. The measurements point to a smooth, porous layer over denser, rougher material.</p>
+<a href="https://doi.org/10.1029/2025JE009161">Fine et al. · JGR Planets ↗</a></article>
+<article id="polar"><div class="tag">Polar terrain · 2026</div><h3>Why some plains look bright</h3>
+<p>With Marco Mastrogiuseppe, I studied how much radar energy returns from Titan’s north polar terrain at different viewing angles. In the bright plains, much of the signal appears to scatter within the ground. Darker areas are consistent with deposits of solid hydrocarbons over the plains.</p>
+<a href="https://doi.org/10.1109/TGRS.2025.3647365">Mastrogiuseppe et al. · IEEE TGRS ↗</a></article>
+<article id="solid"><div class="tag">Bistatic radar · In progress</div><h3>Radar reflections from solid ground</h3>
+<p>Our study of Cassini’s bistatic radar observations of Titan’s solid surface is in progress. We expect publication in 2027.</p></article>
+</div></section>
+<section id="worlds">
+<div class="heading"><h2>Beyond Titan</h2><a href="#papers">Selected publications ↓</a></div>
+<div class="grid">
+<article id="moon"><div class="tag">Moon · Kaguya</div><h3>Searching for lava tubes</h3>
+<p>Could an intact tunnel continue beyond a collapsed lunar channel? At Marius Hills, nearby slopes can send back echoes that look like buried structures. I simulate those echoes from topographic maps and compare them with Kaguya’s Lunar Radar Sounder data. Signals the terrain cannot explain are candidates for further study.</p>
+<div class="refs"><a href="https://www.hou.usra.edu/meetings/lpsc2021/pdf/2156.pdf">LPSC 2021 abstract (PDF) ↗</a>
+<a href="https://www.researchgate.net/publication/349103042_SURFACE_CLUTTER_SIMULATIONS_AND_SUPER_RESOLUTION_PROCESSING_OF_THE_SELENE_KAGUYA_LUNAR_RADAR_SOUNDER_DATA">LPSC 2021 on ResearchGate ↗</a>
+<a href="https://www.researchgate.net/publication/357872180_High_Resolution_Radar_Clutter_Analysis_Of_The_Selene_Kaguya_Lunar_Radar_Sounder_Data">AGU 2021 presentation ↗</a></div></article>
+<article id="venus"><div class="tag">Venus · Magellan</div><h3>Searching for active volcanoes</h3>
+<p>Our proposal to search for active volcanism on Venus using Magellan radar images has been accepted. We expect to begin in 2027 by aligning images of the same terrain taken on different passes. We’ll test whether changes in viewing angle can explain apparent changes around volcanic vents and lava flows.</p>
+<a href="https://science.nasa.gov/mission/magellan/">NASA’s Magellan mission ↗</a></article>
+<article id="mars"><div class="tag">Mars · Polar ice</div><h3>Can ice mimic a lake?</h3>
+<p>Bright radar echoes beneath Mars’s south polar cap have been interpreted as evidence of liquid water. Dan Lalich, Alex Hayes and I simulated layers of dusty ice. Small differences in layer thickness and dust content allowed the echoes to reinforce one another, reproducing the bright reflections without liquid water.</p>
+<div class="refs"><a href="https://doi.org/10.1126/sciadv.adj9546">Lalich et al. · Science Advances (2024) ↗</a><a href="https://news.cornell.edu/stories/2024/06/simulations-dampen-excitement-about-liquid-water-mars">Cornell Chronicle ↗</a></div></article>
 </div></section>
 <section id="papers">
 <div class="heading"><h2>Selected publications</h2><a href="https://scholar.google.com/scholar?q=author%3A%22Valerio+Poggiali%22">Google Scholar →</a></div>
 <!-- To add a paper, copy one publication link and update its year, DOI, title and citation. -->
 <a class="paper" href="https://doi.org/10.1029/2025JE009161"><time>2026</time><div>Titan’s Plains Revealed: Evidence for a Layered Surface<small>Fine, Poggiali, Lalich &amp; Hayes · Journal of Geophysical Research: Planets</small></div></a>
 <a class="paper" href="https://doi.org/10.1109/TGRS.2025.3647365"><time>2026</time><div>Characterization of Titan’s Northern Polar Terrains From Inversion of Cassini RADAR Data<small>Mastrogiuseppe et al. · IEEE Transactions on Geoscience and Remote Sensing</small></div></a>
+<a class="paper" href="https://doi.org/10.1029/2025GL117270"><time>2025</time><div>Similar Liquid Composition and Surface State of Titan’s Northern Lakes From Cassini Bistatic Radar Experiment<small>Brighi et al. · Geophysical Research Letters</small></div></a>
+<a class="paper" href="https://doi.org/10.1126/sciadv.adj9546"><time>2024</time><div>Small variations in ice composition and layer thickness explain bright reflections below martian polar cap without liquid water<small>Lalich, Hayes &amp; Poggiali · Science Advances</small></div></a>
 <a class="paper" href="https://doi.org/10.1038/s41467-024-49837-2"><time>2024</time><div>Surface properties of the seas of Titan as revealed by Cassini mission bistatic radar experiments<small>Poggiali et al. · Nature Communications</small></div></a>
 <a class="paper" href="https://doi.org/10.1029/2020JE006558"><time>2020</time><div>The Bathymetry of Moray Sinus at Titan’s Kraken Mare<small>Poggiali et al. · Journal of Geophysical Research: Planets</small></div></a>
 <a class="paper" href="https://doi.org/10.1109/TGRS.2019.2912575"><time>2019</time><div>High-Resolution Topography of Titan Adapting the Delay/Doppler Algorithm to the Cassini RADAR Altimeter Data<small>Poggiali et al. · IEEE Transactions on Geoscience and Remote Sensing</small></div></a>
@@ -110,27 +163,46 @@
 <p>Senior Research Associate<br>Center for Astrophysics and Planetary Science<br>Department of Astronomy, Cornell University<br>410 Space Science Building, Ithaca, NY</p>
 <div class="heading"><a href="https://astro.cornell.edu/valerio-poggiali">Cornell profile →</a><a href="#home">Back to top ↑</a></div>
 <details><summary>Image credits</summary>
-<p>Second portrait · <a href="https://hayesresearchgroup.com/valerio-poggiali/">Hayes Research Group</a><br>Near-infrared mosaics · <a href="https://science.nasa.gov/resource/specular-spectacular/">PIA18432</a> and <a href="https://science.nasa.gov/resource/peering-through-titans-haze/">PIA20016</a> · NASA/JPL-Caltech/University of Arizona/University of Idaho<br>
+<p>Second portrait · <a href="https://hayesresearchgroup.com/valerio-poggiali/">Hayes Research Group</a><br><a href="https://science.nasa.gov/photojournal/cassinis-view-of-titan-natural-color-composite/">Titan in natural color · PIA06230</a> · NASA/JPL/Space Science Institute<br><a href="https://science.nasa.gov/photojournal/perspective-on-kraken-mare-shores/">Kraken Mare · PIA19051</a> · NASA/JPL-Caltech/ASI<br>
 Ligeia Mare · <a href="https://science.nasa.gov/resource/vast-ligeia-mare-in-false-color-3/">PIA17031</a> · NASA/JPL-Caltech/ASI/Cornell<br>
 Vid Flumina · <a href="https://www.esa.int/ESA_Multimedia/Images/2016/09/Methane-flooded_canyons_on_Titan">Methane-flooded canyons on Titan</a> · NASA/JPL-Caltech/ASI</p></details>
 </div></footer>
 <script>
-const views=[
-['18432','VIMS','Titan from space','#research','Sunlight glints off Titan’s northern seas in a near-infrared view from Cassini.'],
-['17031','RADAR · SAR','Ligeia Mare’s depths','#bathymetry','False-color SAR mosaic of Ligeia Mare, with a dark sea framed by a branching golden coastline.'],
-['vid-flumina','RADAR · SAR','Vid Flumina’s canyons','#canyons','Branching river channels entering the dark waters of Ligeia Mare from the left.']
-];
-let current=0;
 const el=id=>document.getElementById(id);
-document.querySelectorAll('header figcaption button').forEach((button,i)=>button.onclick=()=>{
- current=(current+(i?1:-1)+views.length)%views.length;
- const [id,sensor,title,url,alt]=views[current];
- el('planet').src=id+'.jpg';
- el('planet').alt=alt;
- el('sensor').textContent='0'+(current+1)+' / 03 · CASSINI '+sensor;
- el('caption').textContent=title+' →';
- el('caption').href=el('scene').href=url;
-});
+const motion=matchMedia('(prefers-reduced-motion: reduce)');
+const radar=document.querySelector('header figure');
+const views=Array.from(document.querySelectorAll('#research article'));
+let current=0, playing=!motion.matches, visible=false, hovering=false, radarTimer;
+function advance(step){
+ current=(current+step+views.length)%views.length;
+ const view=views[current], img=view.querySelector('img');
+ el('planet').src=img.src;
+ el('planet').alt=img.alt;
+ el('sensor').textContent='0'+(current+1)+' / 03 · CASSINI SAR';
+ el('caption').textContent=view.dataset.title+' →';
+ el('caption').href=el('scene').href='#'+view.id;
+}
+function scheduleRadar(){
+ clearInterval(radarTimer);
+ el('auto').textContent=playing?'Ⅱ':'▶';
+ el('auto').setAttribute('aria-label',playing?'Pause radar images':'Start radar images');
+ el('slide-label').setAttribute('aria-live',playing?'off':'polite');
+ if(playing && visible && !hovering && !document.hidden) radarTimer=setInterval(()=>advance(1),8000);
+}
+function choose(step){playing=false;scheduleRadar();advance(step)}
+el('auto').onclick=()=>{playing=!playing;scheduleRadar()};
+el('prev').onclick=()=>choose(-1);
+el('next').onclick=()=>choose(1);
+radar.onmouseenter=()=>{hovering=true;scheduleRadar()};
+radar.onmouseleave=()=>{hovering=false;scheduleRadar()};
+radar.onfocusin=e=>{if(e.target!==el('auto')){playing=false;scheduleRadar()}};
+radar.onkeydown=e=>{
+ if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();choose(e.key==='ArrowLeft'?-1:1)}
+};
+motion.addEventListener('change',()=>{if(motion.matches){playing=false;scheduleRadar()}});
+document.addEventListener('visibilitychange',scheduleRadar);
+new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;scheduleRadar()}).observe(radar);
+scheduleRadar();
 
 // Only rotate portraits while the About gallery is visible.
 const gallery=document.querySelector('.portraits');
@@ -153,7 +225,7 @@ const portraits=[
   "Valerio having breakfast at a café"
  ]
 ];
-const motion=matchMedia('(prefers-reduced-motion: reduce)');
+
 const play=el('photo-play'), counter=el('photo-count');
 let portrait=0, rotating=!motion.matches, inView=false, timer;
 function showPortrait(step){

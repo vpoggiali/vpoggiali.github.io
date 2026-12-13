@@ -115,3 +115,61 @@ article:target h3{color:var(--rust)}
 #photo-play span{width:10px;height:13px;border-inline:3px solid}
 #photo-play.paused span{width:0;height:0;border:7px solid transparent;border-right:0;border-left:11px solid}
 @media(prefers-reduced-motion:reduce){.frames img{transition:none}}
+
+/* Cassini in visible light and radar */
+.hero{width:min(97%,1580px);display:grid;grid-template-columns:31% 38% 31%;min-height:0;padding:36px 0 44px}
+.optical{text-align:center;display:block;mix-blend-mode:screen;color:var(--gold);font:600 12px monospace;letter-spacing:1px}
+.optical img{display:block;width:100%;margin:0 auto -5%;aspect-ratio:1;object-fit:contain}
+.intro{text-align:center;padding:36px 0}
+.intro .tag,.links{justify-content:center}
+.intro .tag:after{content:'';width:39px;border-top:1px solid}
+h1{font-size:clamp(46px,5.2vw,84px)}
+.role{font-size:clamp(17px,1.57vw,25px)}
+.intro p{max-width:42ch;margin:20px auto 30px;padding:0 8px}
+.links{flex-wrap:wrap;gap:12px 24px}
+figure{position:relative;inset:auto;height:100%;min-height:345px}
+#scene{position:absolute;inset:0 0 28px;height:auto}
+#planet{display:block}
+figcaption{left:5%;right:5%;bottom:4%;line-height:1.5}
+figcaption small{letter-spacing:1px}
+figcaption button{margin:0;width:36px;height:36px}
+figcaption button:first-child{font-size:13px}
+.refs{display:flex;gap:12px 18px;flex-wrap:wrap;margin-top:auto}
+.refs a{line-height:1.4!important;margin:0}
+.refs details{width:100%;color:var(--rust);font-weight:bold;padding:12px 0 0;border-color:var(--line)}
+.refs details a{display:block;margin-top:10px}
+#worlds article p{margin-bottom:22px}
+#more .tag,#worlds .tag{border-top:2px solid #d6a46c;padding-top:17px}
+#research article img{object-position:center}
+#research #canyons img{object-position:15% center}
+#research #bathymetry img{object-position:center 58%}
+@media(max-width:1100px){
+.hero{grid-template-columns:27% 41% 32%}
+figcaption{left:3%;right:3%}figcaption small{letter-spacing:0;font-size:10px}
+.links{font-size:14px;gap:14px}.cta{padding:9px 12px}
+.intro p{font-size:16px}
+}
+@media(max-width:930px){
+.hero{grid-template-columns:40% 60%;width:90%;padding:18px 0 30px}
+.intro{grid-column:1/-1;grid-row:1;padding:16px 0 6px}
+.intro p{margin:14px auto 22px}
+h1{font-size:clamp(38px,11vw,67px)}
+.role{font-size:clamp(16px,4.7vw,22px)}
+figure{margin:0;height:clamp(230px,48vw,370px);min-height:0}
+figcaption{bottom:0}
+.optical{font-size:10px;letter-spacing:.4px}
+.grid{grid-template-columns:1fr;gap:38px}
+#research article{display:grid;grid-template-columns:35% 1fr;column-gap:24px;align-content:start}
+#research article img{grid-row:1/5;height:100%;margin:0}
+}
+@media(max-width:640px){
+#research article{display:flex}
+#research article img{height:auto;margin-bottom:20px}
+figcaption{flex-direction:column;gap:7px;text-align:center}
+figcaption small{font-size:9px}
+#scene{bottom:62px}
+.optical{align-self:start;margin-top:14px}
+figure{height:clamp(230px,59vw,335px)}
+.intro .tag{font-size:10px}
+#worlds .grid{gap:34px}
+}
