@@ -31,7 +31,7 @@
 <main class="wrap">
 <section id="about">
 <div class="portraits" role="region" aria-roledescription="carousel" aria-label="Photos of Valerio Poggiali">
-<img class="portrait" src="Valerio_web.webp" alt="Valerio Poggiali" width="640" height="640">
+<img class="portrait" src="courtyard.webp" alt="Valerio seated beside an arched courtyard" width="800" height="800">
 <div class="photo-controls" hidden>
 <button id="photo-play" aria-label="Pause portrait rotation"><span aria-hidden="true"></span></button>
 <button id="photo-prev" aria-label="Previous portrait">←</button>
@@ -110,7 +110,7 @@
 <p>Senior Research Associate<br>Center for Astrophysics and Planetary Science<br>Department of Astronomy, Cornell University<br>410 Space Science Building, Ithaca, NY</p>
 <div class="heading"><a href="https://astro.cornell.edu/valerio-poggiali">Cornell profile →</a><a href="#home">Back to top ↑</a></div>
 <details><summary>Image credits</summary>
-<p>Opening portrait · <a href="https://hayesresearchgroup.com/valerio-poggiali/">Hayes Research Group</a><br>Near-infrared mosaics · <a href="https://science.nasa.gov/resource/specular-spectacular/">PIA18432</a> and <a href="https://science.nasa.gov/resource/peering-through-titans-haze/">PIA20016</a> · NASA/JPL-Caltech/University of Arizona/University of Idaho<br>
+<p>Second portrait · <a href="https://hayesresearchgroup.com/valerio-poggiali/">Hayes Research Group</a><br>Near-infrared mosaics · <a href="https://science.nasa.gov/resource/specular-spectacular/">PIA18432</a> and <a href="https://science.nasa.gov/resource/peering-through-titans-haze/">PIA20016</a> · NASA/JPL-Caltech/University of Arizona/University of Idaho<br>
 Ligeia Mare · <a href="https://science.nasa.gov/resource/vast-ligeia-mare-in-false-color-3/">PIA17031</a> · NASA/JPL-Caltech/ASI/Cornell<br>
 Vid Flumina · <a href="https://www.esa.int/ESA_Multimedia/Images/2016/09/Methane-flooded_canyons_on_Titan">Methane-flooded canyons on Titan</a> · NASA/JPL-Caltech/ASI</p></details>
 </div></footer>
@@ -137,6 +137,10 @@ const gallery=document.querySelector('.portraits');
 const photo=gallery.querySelector('.portrait');
 const portraits=[
  [
+  "courtyard.webp",
+  "Valerio seated beside an arched courtyard"
+ ],
+ [
   "Valerio_web.webp",
   "Valerio Poggiali"
  ],
@@ -145,12 +149,8 @@ const portraits=[
   "Valerio with coffee and a map aboard a ferry"
  ],
  [
-  "courtyard.webp",
-  "Valerio seated beside an arched courtyard"
- ],
- [
   "cafe.webp",
-  "Valerio having breakfast at a caf\u00e9"
+  "Valerio having breakfast at a café"
  ]
 ];
 const motion=matchMedia('(prefers-reduced-motion: reduce)');
