@@ -27,7 +27,7 @@ Titan at NASA ↗</a>
 <figure aria-label="Cassini radar views of Titan" aria-roledescription="carousel">
 <a id="scene" href="#ligeia"><img id="planet" src="17031.jpg" alt="Ligeia Mare’s dark waters and branching coastline in false color"></a>
 <figcaption><div id="slide-label" aria-live="off"><small id="sensor">01 / 03 · CASSINI SAR</small><br><a id="caption" href="#ligeia">Ligeia Mare →</a></div>
-<div><button id="auto" aria-label="Pause radar images">Ⅱ</button><button id="prev" aria-label="Previous image">←</button><button id="next" aria-label="Next image">→</button></div></figcaption>
+<div><button id="auto" aria-label="Pause radar images"><svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path id="play-icon" d="M2 0h3v12H2zM7 0h3v12H7z"/></svg></button><button id="prev" aria-label="Previous image">←</button><button id="next" aria-label="Next image">→</button></div></figcaption>
 </figure>
 </div>
 </header>
@@ -184,7 +184,7 @@ function advance(step){
 }
 function scheduleRadar(){
  clearInterval(radarTimer);
- el('auto').textContent=playing?'Ⅱ':'▶';
+ el('play-icon').setAttribute('d',playing?'M2 0h3v12H2zM7 0h3v12H7z':'M1 0L12 6L1 12Z');
  el('auto').setAttribute('aria-label',playing?'Pause radar images':'Start radar images');
  el('slide-label').setAttribute('aria-live',playing?'off':'polite');
  if(playing && visible && !hovering && !document.hidden) radarTimer=setInterval(()=>advance(1),8000);
