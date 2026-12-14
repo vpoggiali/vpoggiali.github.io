@@ -47,3 +47,11 @@ main a.course-card{display:flex;flex-direction:column;min-width:0;background:#ff
  .course-aside{max-width:440px}
  header nav{gap:8px 14px;font-size:13px}
 }
+
+/* Homepage flyer previews show only the artwork and course title. */
+.course-preview{display:block;width:100%;height:auto;overflow:hidden;flex-shrink:0}
+.course-heading{display:flex;align-items:center;justify-content:space-between;gap:16px 20px;flex-wrap:wrap}
+.course-heading>div{flex:1 1 230px;min-width:0}
+.sce-brand{display:block;flex:0 0 180px;width:180px;height:auto;max-width:100%;overflow:hidden}
+.course-heading .tag{display:block}
+@media(max-width:680px){.sce-brand{flex-basis:160px;width:160px}}
