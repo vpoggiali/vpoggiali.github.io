@@ -1,0 +1,49 @@
+/* Courses share the typography and palette of the research homepage. */
+header nav{flex-wrap:wrap;column-gap:clamp(14px,2vw,32px);row-gap:8px}
+.course-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:30px}
+main a.course-card{display:flex;flex-direction:column;min-width:0;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;font:inherit;color:var(--ink);text-decoration:none}
+.course-card:hover{border-color:var(--rust)}
+.course-card:focus-visible{outline:3px solid var(--rust);outline-offset:5px}
+.course-card img{display:block;width:100%;height:auto;max-height:510px;object-fit:contain;background:#fff}
+.course-card-text{padding:22px 26px 26px;display:flex;flex:1;flex-direction:column}
+.course-card h3{margin:10px 0 0;font-size:31px}
+.course-card p{font-weight:400}
+.course-read{color:var(--rust);font:bold 14px Arial;margin-top:auto}
+.course-shell{min-height:100vh}
+.course-shell .bar{gap:25px}
+.course-shell .course-banner{padding:56px 0 62px}
+.course-banner .tag{color:var(--gold)}
+.course-banner h1{font-size:clamp(37px,5vw,68px);max-width:19ch;margin:18px 0 22px;letter-spacing:-.035em}
+.course-banner p{color:#d0d7df;font-size:19px;max-width:64ch}
+.course-banner .course-back{display:inline-block;color:var(--gold);font-size:14px;margin-bottom:32px}
+.course-meta{display:flex;flex-wrap:wrap;gap:9px 28px;font-size:14px;color:#efcba1}
+.course-layout{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:7%;align-items:start;padding:55px 0 65px}
+.course-description{min-width:0}
+.course-description h2{font-size:34px;margin:0 0 20px}
+.course-description h2:not(:first-child){margin-top:36px}
+.course-description ul{padding-left:22px;color:#455461;line-height:1.7}
+.course-description li{margin-bottom:12px}
+.course-description a{line-height:1.6}
+.course-description .course-enroll{display:inline-block;background:var(--rust);color:#fff;padding:12px 20px;border-radius:5px;margin:8px 0 12px}
+.course-aside{margin:0}
+.course-aside img{display:block;width:100%;height:auto;border-radius:6px}
+.course-aside p{font-size:14px}
+.course-shell footer{padding:35px 0}
+#courses{scroll-margin-top:20px}
+@media(max-width:1100px){
+ header .bar{height:auto;min-height:86px;flex-direction:column;justify-content:center;padding:18px 0;gap:16px}
+ header nav{width:100%;justify-content:center;font-size:14px;gap:8px 22px}
+}
+@media(max-width:680px){
+ .course-grid,.course-layout{grid-template-columns:1fr;gap:28px}
+ .course-card img{max-height:none}
+ .course-card h3{font-size:28px}
+ .course-card-text{padding:20px}
+ .course-shell .course-banner{padding:30px 0 38px}
+ .course-banner p{font-size:17px}
+ .course-banner .course-back{margin-bottom:20px}
+ .course-meta{gap:8px 18px}
+ .course-layout{padding:35px 0 45px}
+ .course-aside{max-width:440px}
+ header nav{gap:8px 14px;font-size:13px}
+}
