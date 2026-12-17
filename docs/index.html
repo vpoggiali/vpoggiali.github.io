@@ -7,41 +7,37 @@
 <meta name="description" content="Planetary scientist and radar engineer at Cornell University. Research on Titan’s seas, canyons and plains using Cassini radar observations.">
 <link rel="stylesheet" href="style.css?v=panorama1">
 <link rel="stylesheet" href="courses.css?v=trim2">
-<style>
-.cornell-seal{display:block;width:clamp(86px,7vw,144px);height:auto;margin:0 auto clamp(14px,1.15vw,24px);background:#000;border-radius:50%}
-@media(min-width:931px){
- .hero .intro{padding:18px 0 clamp(24px,calc(18vw - 212px),154px)}
-}
-@media(max-width:930px){.cornell-seal{width:clamp(70px,12vw,94px)}}
-.hero .intro .verne-quote{margin:0 0 24px;padding:0;border:0;color:#d0d7df;font:italic 14px/1.55 Georgia,"Times New Roman",serif;max-width:100%;text-wrap:pretty}
-</style>
-</head>
-<body id="home">
-<header>
-<div class="wrap bar">
-<a class="brand" href="#home"><svg width="49" height="42" viewBox="0 0 52 44" fill="none" aria-hidden="true"><g transform="rotate(-33 26 22)" stroke="#efbd7d" stroke-width="1.5"><circle cx="26" cy="22" r="15"/><ellipse cx="26" cy="22" rx="26" ry="6"/><circle cx="44" cy="18" r="2.5" fill="#efbd7d"/></g></svg>Valerio Poggiali</a>
-<nav><a href="#about">About</a><a href="#research">Research</a><a href="#papers">Publications</a><a href="#courses">Courses</a><a href="#students">Students</a><a href="#contact">Contact</a></nav>
-</div>
-<div class="wrap hero">
-<a class="optical" href="https://science.nasa.gov/saturn/moons/titan/facts/">
-<img src="titan.jpg" width="758" height="766" style="height:auto" alt="Titan’s orange haze in visible light, photographed by Cassini">
-<span>Titan at NASA ↗</span></a>
-<div class="intro">
-<img class="cornell-seal" src="https://communications.as.cornell.edu/themes/custom/discovery/images/cornell-white.svg" width="121" height="121" alt="Cornell University seal" referrerpolicy="no-referrer">
-<div class="tag">Cornell University</div>
-<h1>Valerio Poggiali</h1>
-<div class="role">Planetary Scientist &amp; Radar Engineer</div>
+<link rel="stylesheet" href="flight.css?v=dive10">
+<link rel="stylesheet" href="radar-lab.css?v=2">
+<script defer src="radar-motion.js"></script>
+</head><body id="home">
+<header id="flight">
+<div class="stage">
+<div id="sky"><canvas id="stars"></canvas><img id="globe" src="titan.jpg" alt="Titan in natural color, photographed by Cassini"></div>
+<div id="mist"></div>
+<div id="opening">
+<div class="mast"><a href="https://astro.cornell.edu/valerio-poggiali" class="college" target="_blank" rel="noopener"><img src="seal.svg" alt="">Cornell University</a>
+<nav><a href="#about">About</a><a href="#research">Research</a><a href="#papers">Publications</a><a href="#courses">Courses</a><a href="#students">Students</a><a href="#contact">Contact</a></nav></div>
+<div class="identity">
+<span class="eyebrow">Planetary scientist &amp; radar engineer</span>
+<h1>Valerio Poggiali, PhD</h1>
 <p>I use radar echoes to study planetary surfaces, from the depths of Titan’s seas to the vast expanses of the lunar maria.</p>
-<blockquote class="verne-quote"><em>“You are going to visit the land of marvels.” — Jules Verne</em></blockquote>
-<div class="links"><a href="#research" class="cta">Explore research <span>↓</span></a><a href="#papers">Publications <span>→</span></a></div>
 </div>
-<figure aria-label="Cassini radar views of Titan" aria-roledescription="carousel">
-<a id="scene" href="#ligeia"><img id="planet" src="17031.jpg" alt="Ligeia Mare’s dark surface and branching coastline in false color"></a>
-<figcaption><div id="slide-label" aria-live="off"><small id="sensor">01 / 03 · CASSINI SAR</small><br><a id="caption" href="#ligeia">Ligeia Mare →</a></div>
-<div><button id="auto" aria-label="Pause radar images"><svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path id="play-icon" d="M2 0h3v12H2zM7 0h3v12H7z"/></svg></button><button id="prev" aria-label="Previous image">←</button><button id="next" aria-label="Next image">→</button></div></figcaption>
-</figure>
+<div class="bottom"><a href="#through" id="start"><b>↓</b> Descend through the haze</a><a href="https://science.nasa.gov/saturn/moons/titan/facts/" class="source" target="_blank" rel="noopener">Titan &nbsp; / &nbsp; Cassini ISS ↗</a></div>
 </div>
-</header>
+<div id="polar-scene"><canvas id="surface" role="img" aria-label="Cassini SAR view of Ligeia Mare, presented nearly overhead"></canvas><img id="fallback-map" src="17031.jpg" alt="Cassini radar view of Ligeia Mare"><div id="focus-haze"></div></div>
+<div id="abyss"></div>
+<div id="through"></div>
+<div id="cloud"><span class="eyebrow">Titan</span><blockquote>“You are going to visit the land of marvels.” <span>Jules Verne</span></blockquote></div>
+<div id="land"><span class="eyebrow">Cassini &nbsp; / &nbsp; Ligeia Mare · SAR</span><h2>Ligeia Mare</h2><p>A sea and its branching shores.</p><a href="https://science.nasa.gov/resource/vast-ligeia-mare-in-false-color-3/" target="_blank" rel="noopener">Explore the Cassini image ↗</a><span class="map-note">False-color SAR · NASA/JPL-Caltech/ASI/Cornell</span></div>
+<div id="dive"><h2>Let’s dive deeper</h2></div>
+<a id="skip" href="#north">Continue to the research ↓</a>
+</div></header>
+<div id="north">
+<div class="wrap"><span class="eyebrow">Cassini &nbsp; / &nbsp; Synthetic aperture radar</span>
+<h2 id="seas-title">Titan’s seas and rivers</h2>
+<p>What can a radar echo tell us about the liquid below? Explore the composition of Titan’s seas, its flooded canyons and the depths measured by Cassini.</p>
+<div class="chapters"><a href="#ligeia"><img src="17031.jpg" alt=""><div><small>Composition and roughness</small><h3>Ligeia Mare ↘</h3></div></a><a href="#canyons"><img src="vid-flumina.jpg" alt=""><div><small>Flooded canyons</small><h3>Vid Flumina ↘</h3></div></a><a href="#bathymetry"><img src="kraken-mare.webp" alt=""><div><small>Measuring depth</small><h3>Kraken Mare ↘</h3></div></a></div></div></div>
 <main class="wrap">
 <section id="about">
 <div class="portraits" role="region" aria-roledescription="carousel" aria-label="Photos of Valerio Poggiali">
@@ -57,10 +53,10 @@
 <p>I’m a Senior Research Associate at Cornell University’s Center for Astrophysics and Planetary Science. I earned my PhD at Sapienza University of Rome in 2016.</p>
 <p>My work starts with a practical question. How much can we learn about a landscape from a radar echo? On Titan's seas, a second echo arriving just after the first can mean that a radar pulse has traveled through liquid, bounced off the seafloor and returned to the spacecraft.</p>
 <p>I develop signal processing techniques to separate closely spaced echoes and use scattering models to estimate surface roughness and dielectrical properties. I use Monte Carlo simulations to measure how uncertain those estimates are.</p>
-<div class="profilelinks"><a href="https://astro.cornell.edu/valerio-poggiali">Cornell profile →</a><a href="#contact">Get in touch →</a></div>
+<div class="profilelinks"><a href="https://astro.cornell.edu/valerio-poggiali" target="_blank" rel="noopener">Cornell profile →</a><a href="#contact">Get in touch →</a></div>
 </div></section>
-<section id="research">
-<div class="heading"><h2>Titan’s seas and rivers</h2><a href="#more">More on Titan ↓</a></div>
+<section id="research" aria-labelledby="seas-title">
+<div class="heading" style="justify-content:flex-end"><a href="#more">More on Titan ↓</a></div>
 <div class="grid">
 <article id="ligeia" data-title="Ligeia Mare">
 <img src="17031.jpg" alt="The dark surface of Ligeia Mare and its branching coastline in false color">
@@ -69,13 +65,13 @@
 <p>Cassini sent a radio signal toward Titan and we listened from Earth. Comparing reflections across Ligeia, Kraken and Punga, we found evidence of variability in liquid composition and of methane-rich rivers mixing with seas containing more ethane. The open seas were calmer than some of the straits and river mouths.</p>
 <p>In a follow-up study led by Giancorrado Brighi, we examined seven smaller northern lakes. All the liquid bodies analyzed across these studies appeared rich in methane, with surface roughness of just a few millimeters.</p>
 <div class="refs">
-<a href="https://doi.org/10.1038/s41467-024-49837-2">Seas · Nature Communications (2024) ↗</a>
-<a href="https://doi.org/10.1029/2025GL117270">Lakes · Brighi et al. (2025) ↗</a>
+<a href="https://doi.org/10.1038/s41467-024-49837-2" target="_blank" rel="noopener">Seas · Nature Communications (2024) ↗</a>
+<a href="https://doi.org/10.1029/2025GL117270" target="_blank" rel="noopener">Lakes · Brighi et al. (2025) ↗</a>
 <a href="#spectra">Explore the echoes ↓</a>
 <details><summary>In the press</summary>
-<a href="https://news.cornell.edu/stories/2024/07/new-analysis-cassini-data-yields-insights-titans-seas">Cornell Chronicle ↗</a>
-<a href="https://doi.org/10.1016/S0262-4079(24)01346-0">New Scientist · A closer look at Titan’s strange seas ↗</a>
-<a href="https://www.nytimes.com/search?query=Titan%20Cassini%20seas&amp;startDate=20240701&amp;endDate=20241231">Search The New York Times for 2024 coverage ↗</a></details>
+<a href="https://news.cornell.edu/stories/2024/07/new-analysis-cassini-data-yields-insights-titans-seas" target="_blank" rel="noopener">Cornell Chronicle ↗</a>
+<a href="https://doi.org/10.1016/S0262-4079(24)01346-0" target="_blank" rel="noopener">New Scientist · A closer look at Titan’s strange seas ↗</a>
+<a href="https://www.nytimes.com/search?query=Titan%20Cassini%20seas&amp;startDate=20240701&amp;endDate=20241231" target="_blank" rel="noopener">Search The New York Times for 2024 coverage ↗</a></details>
 </div></article>
 <article id="canyons" data-title="Vid Flumina">
 <img src="vid-flumina.jpg" alt="Vid Flumina’s branching channels empty into Ligeia Mare on the right">
@@ -83,10 +79,10 @@
 <h3>Liquid in the canyons</h3>
 <p>From orbit, a dry channel with a smooth floor can look as dark as a river. When Cassini pointed its radar straight down over Vid Flumina, the echoes were exceptionally sharp. They came from smooth liquid surfaces 240 to 570 meters below the canyon rims.</p>
 <p>In the main channels, the liquid stood at the same level as Ligeia Mare. That match suggests the sea had flooded the lower reaches of the river system.</p>
-<div class="refs"><a href="https://doi.org/10.1002/2016GL069679">Liquid-filled canyons on Titan (2016) ↗</a>
+<div class="refs"><a href="https://doi.org/10.1002/2016GL069679" target="_blank" rel="noopener">Liquid-filled canyons on Titan (2016) ↗</a>
 <details><summary>In the press</summary>
-<a href="https://news.cornell.edu/stories/2016/10/titan-gorges-moon-features-steep-liquid-filled-canyons">Cornell Chronicle · Titan is gorges ↗</a>
-<a href="https://www.nytimes.com/2016/08/13/science/titan-flooded-canyons-saturn.html">The New York Times · Flooded canyons (2016) ↗</a></details>
+<a href="https://news.cornell.edu/stories/2016/10/titan-gorges-moon-features-steep-liquid-filled-canyons" target="_blank" rel="noopener">Cornell Chronicle · Titan is gorges ↗</a>
+<a href="https://www.nytimes.com/2016/08/13/science/titan-flooded-canyons-saturn.html" target="_blank" rel="noopener">The New York Times · Flooded canyons (2016) ↗</a></details>
 </div></article>
 <article id="bathymetry" data-title="Kraken Mare">
 <img src="kraken-mare.webp" alt="Kraken Mare’s connected basins in blue and black against gold terrain in Cassini’s false-color radar mosaic">
@@ -94,17 +90,17 @@
 <h3>Sounding Moray Sinus</h3>
 <p>In Moray Sinus, a bay of Titan’s largest sea, Cassini detected a second echo from the seabed. The delay between echoes gave us a depth of about 85 meters at the deepest point we measured.</p>
 <p>Over the main basin, we lost the bottom echo. If the liquid absorbs radar energy as it does in the bay, the sea there is more than 100 meters deep.</p>
-<div class="refs"><a href="https://doi.org/10.1029/2020JE006558">Moray Sinus · Poggiali et al. (2020) ↗</a>
-<a href="https://news.cornell.edu/stories/2021/01/astronomers-estimate-titans-largest-sea-1000-feet-deep">Cornell Chronicle ↗</a>
-<a href="https://www.nytimes.com/2021/02/21/science/saturn-titan-moon-exploration.html">The New York Times · Titan exploration ↗</a>
+<div class="refs"><a href="https://doi.org/10.1029/2020JE006558" target="_blank" rel="noopener">Moray Sinus · Poggiali et al. (2020) ↗</a>
+<a href="https://news.cornell.edu/stories/2021/01/astronomers-estimate-titans-largest-sea-1000-feet-deep" target="_blank" rel="noopener">Cornell Chronicle ↗</a>
+<a href="https://www.nytimes.com/2021/02/21/science/saturn-titan-moon-exploration.html" target="_blank" rel="noopener">The New York Times · Titan exploration ↗</a>
 <details><summary>Bathymetry campaign · 2014–2020</summary>
 <p>Marco Mastrogiuseppe and I began by timing the delay between echoes from the surface and the seabed of Ligeia Mare. We then modeled how those echoes overlap in shallow liquid. This helped us recover the weaker reflection from the floor of Ontario Lacus.</p><p>Along Cassini’s tracks, we measured depths of about 160 meters in Ligeia Mare, 50 meters in Ontario Lacus and 110 meters in Punga Mare. Some of the small northern lakes surprised us. Despite their modest size, they reached depths of more than 100 meters.</p>
-<a href="https://doi.org/10.1002/2013GL058618">2014 · Ligeia Mare ↗</a>
-<a href="https://doi.org/10.1109/TGRS.2016.2563426">2016 · Modeling the echoes ↗</a>
-<a href="https://doi.org/10.1016/j.icarus.2017.09.009">2018 · Ontario Lacus ↗</a>
-<a href="https://doi.org/10.1016/j.epsl.2018.05.033">2018 · Punga Mare ↗</a>
-<a href="https://doi.org/10.1038/s41550-019-0714-2">2019 · Small northern lakes ↗</a>
-<a href="https://doi.org/10.1029/2020JE006558">2020 · Kraken Mare ↗</a></details>
+<a href="https://doi.org/10.1002/2013GL058618" target="_blank" rel="noopener">2014 · Ligeia Mare ↗</a>
+<a href="https://doi.org/10.1109/TGRS.2016.2563426" target="_blank" rel="noopener">2016 · Modeling the echoes ↗</a>
+<a href="https://doi.org/10.1016/j.icarus.2017.09.009" target="_blank" rel="noopener">2018 · Ontario Lacus ↗</a>
+<a href="https://doi.org/10.1016/j.epsl.2018.05.033" target="_blank" rel="noopener">2018 · Punga Mare ↗</a>
+<a href="https://doi.org/10.1038/s41550-019-0714-2" target="_blank" rel="noopener">2019 · Small northern lakes ↗</a>
+<a href="https://doi.org/10.1029/2020JE006558" target="_blank" rel="noopener">2020 · Kraken Mare ↗</a></details>
 </div></article>
 </div></section>
 <section id="spectra">
@@ -112,14 +108,14 @@
 <h2>Bistatic radar echoes from the seas</h2>
 <div class="split">
 <div>
-<a href="spectra.png" aria-label="Open the four radar spectra at full resolution"><img src="spectra.png" width="685" height="518" loading="lazy" alt="Four spectra with narrow peaks in right-handed (blue) and left-handed (red) circular polarization. Panel a has a stronger blue peak, while the peaks nearly overlap in panel c."></a>
-<div class="credit">Figure 3 from <a href="https://doi.org/10.1038/s41467-024-49837-2">Poggiali et al. (2024)</a>, Nature Communications. Reproduced unchanged under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. <a href="spectra.png">Enlarge figure →</a></div>
+<a href="spectra.png" aria-label="Open the four radar spectra at full resolution" target="_blank" rel="noopener"><img src="spectra.png" width="685" height="518" loading="lazy" alt="Four spectra with narrow peaks in right-handed (blue) and left-handed (red) circular polarization. Panel a has a stronger blue peak, while the peaks nearly overlap in panel c."></a>
+<div class="credit">Figure 3 from <a href="https://doi.org/10.1038/s41467-024-49837-2" target="_blank" rel="noopener">Poggiali et al. (2024)</a>, Nature Communications. Reproduced unchanged under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. <a href="spectra.png" target="_blank" rel="noopener">Enlarge figure →</a></div>
 </div>
 <div><p>Cassini transmitted a radio signal toward Titan. Antennas on Earth picked up the reflection. Each peak shows where the reflected power concentrates in frequency. The blue and red echoes correspond to the two senses of circular polarization.</p>
 <p>We found that the open seas were remarkably smooth. Near some coasts and straits, surface roughness reached 5.2 millimeters.</p><p>Open a panel below to follow the signal across the seas.</p>
 <details name="sea" open><summary>A &nbsp; Ligeia Mare</summary><p>At an incidence angle of 73.6°, the blue peak rises well above the red. The incidence angle is above the <a href="https://en.wikipedia.org/wiki/Brewster%27s_angle" target="_blank" rel="noopener noreferrer">Brewster angle</a>, where the two circularly polarized components of the reflected echo have equal power.</p></details>
 <details name="sea"><summary>B &nbsp; Northern Kraken Mare</summary><p>Look for the white dot in the radar inset. It marks the point where the sea reflected Cassini’s signal toward Earth. At 63.3°, the blue peak still dominates.</p></details>
-<details name="sea"><summary>C &nbsp; Southern Kraken Mare</summary><p>At 51.6°, the two peaks nearly coincide. This is close to the <a href="https://en.wikipedia.org/wiki/Brewster%27s_angle" target="_blank" rel="noopener noreferrer">Brewster angle</a> for the liquid. The way the peak ratio changes with angle helps constrain the liquid’s dielectric constant, estimated at 1.62 ± 0.04 for this southern region of Kraken Mare (<a href="https://www.nature.com/articles/s41467-024-49837-2/tables/1">Table 1, region K7</a>).</p></details>
+<details name="sea"><summary>C &nbsp; Southern Kraken Mare</summary><p>At 51.6°, the two peaks nearly coincide. This is close to the <a href="https://en.wikipedia.org/wiki/Brewster%27s_angle" target="_blank" rel="noopener noreferrer">Brewster angle</a> for the liquid. The way the peak ratio changes with angle helps constrain the liquid’s dielectric constant, estimated at 1.62 ± 0.04 for this southern region of Kraken Mare (<a href="https://www.nature.com/articles/s41467-024-49837-2/tables/1" target="_blank" rel="noopener">Table 1, region K7</a>).</p></details>
 <details name="sea"><summary>D &nbsp; Punga Mare</summary><p>The background is noisier here. During flyby T124, rain near the receiving antenna in Canberra raised the noise level. The weather affecting this measurement was on Earth.</p></details>
 </div></div></section>
 <section id="more">
@@ -127,10 +123,10 @@
 <div class="grid">
 <article id="plains"><div class="tag">Plains · 2026</div><h3>Beneath Titan’s plains</h3>
 <p>Titan’s most widespread terrain looks different depending on the angle from which we observe it. Anthony Fine and I combined Cassini radar images with echoes recorded looking straight down. The measurements point to a smooth, porous layer over denser, rougher material.</p>
-<a href="https://doi.org/10.1029/2025JE009161">Fine et al. · JGR Planets ↗</a></article>
+<a href="https://doi.org/10.1029/2025JE009161" target="_blank" rel="noopener">Fine et al. · JGR Planets ↗</a></article>
 <article id="polar"><div class="tag">Polar terrain · 2026</div><h3 style="color:var(--ink)">Why some plains look bright</h3>
 <p>With Marco Mastrogiuseppe, I studied how much radar energy returns from Titan’s north polar terrain at different viewing angles. The radar-bright plains appear to contain more reflective material, potentially water ice and/or complex organics. Darker areas are consistent with deposits of solid hydrocarbons over the plains.</p>
-<a href="https://doi.org/10.1109/TGRS.2025.3647365">Mastrogiuseppe et al. · IEEE TGRS ↗</a></article>
+<a href="https://doi.org/10.1109/TGRS.2025.3647365" target="_blank" rel="noopener">Mastrogiuseppe et al. · IEEE TGRS ↗</a></article>
 <article id="solid"><div class="tag">Bistatic radar · In progress</div><h3>Radar reflections from solid ground</h3>
 <p>Our study of Cassini’s bistatic radar observations of Titan’s solid surface is in progress. We expect publication in 2027.</p></article>
 </div></section>
@@ -139,39 +135,39 @@
 <div class="grid">
 <article id="moon"><div class="tag">Moon · Kaguya</div><h3>Searching for lava tubes</h3>
 <p>Where a lunar channel disappears, could a lava tube continue underground? I use Kaguya’s Lunar Radar Sounder to look for buried structures in volcanic regions such as the Marius Hills.</p><p>A long groove beside the spacecraft’s path can produce a line in a radar profile that looks like a buried layer. At LPSC and AGU, we showed how to test that possibility. We simulate echoes from lunar topography and compare them with the measurements. An unexplained echo is a candidate for further study. Confirming a tunnel requires additional evidence.</p>
-<div class="refs"><a href="https://www.hou.usra.edu/meetings/lpsc2021/pdf/2156.pdf">LPSC 2021 abstract (PDF) ↗</a>
-<a href="https://www.researchgate.net/publication/349103042_SURFACE_CLUTTER_SIMULATIONS_AND_SUPER_RESOLUTION_PROCESSING_OF_THE_SELENE_KAGUYA_LUNAR_RADAR_SOUNDER_DATA">LPSC 2021 on ResearchGate ↗</a>
-<a href="https://www.researchgate.net/publication/357872180_High_Resolution_Radar_Clutter_Analysis_Of_The_Selene_Kaguya_Lunar_Radar_Sounder_Data">AGU 2021 presentation ↗</a></div></article>
+<div class="refs"><a href="https://www.hou.usra.edu/meetings/lpsc2021/pdf/2156.pdf" target="_blank" rel="noopener">LPSC 2021 abstract (PDF) ↗</a>
+<a href="https://www.researchgate.net/publication/349103042_SURFACE_CLUTTER_SIMULATIONS_AND_SUPER_RESOLUTION_PROCESSING_OF_THE_SELENE_KAGUYA_LUNAR_RADAR_SOUNDER_DATA" target="_blank" rel="noopener">LPSC 2021 on ResearchGate ↗</a>
+<a href="https://www.researchgate.net/publication/357872180_High_Resolution_Radar_Clutter_Analysis_Of_The_Selene_Kaguya_Lunar_Radar_Sounder_Data" target="_blank" rel="noopener">AGU 2021 presentation ↗</a></div></article>
 <article id="venus"><div class="tag">Venus · Magellan</div><h3>Searching for active volcanoes</h3>
 <p>Our proposal to search for active volcanism on Venus using Magellan radar images has been accepted. We plan to begin the analysis in 2027.</p><p>We’ll align synthetic aperture radar images from repeat passes and look for changes in the outlines of vents and lava flows. The same slope can look bright on one pass and dark on another. For each candidate, we’ll test how much of the apparent change the radar viewing geometry can explain.</p>
-<a href="https://science.nasa.gov/mission/magellan/">NASA’s Magellan mission ↗</a></article>
+<a href="https://science.nasa.gov/mission/magellan/" target="_blank" rel="noopener">NASA’s Magellan mission ↗</a></article>
 <article id="mars"><div class="tag">Mars · Polar ice</div><h3>Can ice mimic a lake?</h3>
 <p>Bright radar echoes beneath Mars’s south polar cap have been interpreted as evidence of liquid water. Dan Lalich, Alex Hayes and I simulated layers of dusty ice. Small differences in layer thickness and dust content allowed the echoes to reinforce one another, reproducing the bright reflections without liquid water.</p><p>That distinction matters when interpreting a radar profile. The brightness of the echo alone cannot tell us whether a lake lies beneath the ice.</p>
-<div class="refs"><a href="https://doi.org/10.1126/sciadv.adj9546">Lalich et al. · Science Advances (2024) ↗</a><a href="https://news.cornell.edu/stories/2024/06/simulations-dampen-excitement-about-liquid-water-mars">Cornell Chronicle ↗</a></div></article>
+<div class="refs"><a href="https://doi.org/10.1126/sciadv.adj9546" target="_blank" rel="noopener">Lalich et al. · Science Advances (2024) ↗</a><a href="https://news.cornell.edu/stories/2024/06/simulations-dampen-excitement-about-liquid-water-mars" target="_blank" rel="noopener">Cornell Chronicle ↗</a></div></article>
 </div></section>
 <section id="papers">
-<div class="heading"><h2>Selected publications</h2><a href="https://scholar.google.com/scholar?q=author%3A%22Valerio+Poggiali%22">Google Scholar →</a></div>
+<div class="heading"><h2>Selected publications</h2><a href="https://scholar.google.com/scholar?q=author%3A%22Valerio+Poggiali%22" target="_blank" rel="noopener">Google Scholar →</a></div>
 <!-- To add a paper, copy one publication link and update its year, DOI, title and citation. -->
-<a class="paper" href="https://doi.org/10.1029/2025JE009161"><time>2026</time><div>Titan’s Plains Revealed: Evidence for a Layered Surface<small>Fine, Poggiali, Lalich &amp; Hayes · Journal of Geophysical Research: Planets</small></div></a>
-<a class="paper" href="https://doi.org/10.1109/TGRS.2025.3647365"><time>2026</time><div>Characterization of Titan’s Northern Polar Terrains From Inversion of Cassini RADAR Data<small>Mastrogiuseppe et al. · IEEE Transactions on Geoscience and Remote Sensing</small></div></a>
-<a class="paper" href="https://doi.org/10.1029/2025GL117270"><time>2025</time><div>Similar Liquid Composition and Surface State of Titan’s Northern Lakes From Cassini Bistatic Radar Experiment<small>Brighi et al. · Geophysical Research Letters</small></div></a>
-<a class="paper" href="https://doi.org/10.1126/sciadv.adj9546"><time>2024</time><div>Small variations in ice composition and layer thickness explain bright reflections below martian polar cap without liquid water<small>Lalich, Hayes &amp; Poggiali · Science Advances</small></div></a>
-<a class="paper" href="https://doi.org/10.1038/s41467-024-49837-2"><time>2024</time><div>Surface properties of the seas of Titan as revealed by Cassini mission bistatic radar experiments<small>Poggiali et al. · Nature Communications</small></div></a>
-<a class="paper" href="https://doi.org/10.1029/2020JE006558"><time>2020</time><div>The Bathymetry of Moray Sinus at Titan’s Kraken Mare<small>Poggiali et al. · Journal of Geophysical Research: Planets</small></div></a>
-<a class="paper" href="https://doi.org/10.1109/TGRS.2019.2912575"><time>2019</time><div>High-Resolution Topography of Titan Adapting the Delay/Doppler Algorithm to the Cassini RADAR Altimeter Data<small>Poggiali et al. · IEEE Transactions on Geoscience and Remote Sensing</small></div></a>
-<a class="paper" href="https://doi.org/10.1002/2016GL069679"><time>2016</time><div>Liquid-filled canyons on Titan<small>Poggiali et al. · Geophysical Research Letters</small></div></a>
-<a class="paper" href="https://doi.org/10.1002/2013GL058618"><time>2014</time><div>The bathymetry of a Titan sea<small>Mastrogiuseppe, Poggiali et al. · Geophysical Research Letters</small></div></a>
+<a class="paper" href="https://doi.org/10.1029/2025JE009161" target="_blank" rel="noopener"><time>2026</time><div>Titan’s Plains Revealed: Evidence for a Layered Surface<small>Fine, Poggiali, Lalich &amp; Hayes · Journal of Geophysical Research: Planets</small></div></a>
+<a class="paper" href="https://doi.org/10.1109/TGRS.2025.3647365" target="_blank" rel="noopener"><time>2026</time><div>Characterization of Titan’s Northern Polar Terrains From Inversion of Cassini RADAR Data<small>Mastrogiuseppe et al. · IEEE Transactions on Geoscience and Remote Sensing</small></div></a>
+<a class="paper" href="https://doi.org/10.1029/2025GL117270" target="_blank" rel="noopener"><time>2025</time><div>Similar Liquid Composition and Surface State of Titan’s Northern Lakes From Cassini Bistatic Radar Experiment<small>Brighi et al. · Geophysical Research Letters</small></div></a>
+<a class="paper" href="https://doi.org/10.1126/sciadv.adj9546" target="_blank" rel="noopener"><time>2024</time><div>Small variations in ice composition and layer thickness explain bright reflections below martian polar cap without liquid water<small>Lalich, Hayes &amp; Poggiali · Science Advances</small></div></a>
+<a class="paper" href="https://doi.org/10.1038/s41467-024-49837-2" target="_blank" rel="noopener"><time>2024</time><div>Surface properties of the seas of Titan as revealed by Cassini mission bistatic radar experiments<small>Poggiali et al. · Nature Communications</small></div></a>
+<a class="paper" href="https://doi.org/10.1029/2020JE006558" target="_blank" rel="noopener"><time>2020</time><div>The Bathymetry of Moray Sinus at Titan’s Kraken Mare<small>Poggiali et al. · Journal of Geophysical Research: Planets</small></div></a>
+<a class="paper" href="https://doi.org/10.1109/TGRS.2019.2912575" target="_blank" rel="noopener"><time>2019</time><div>High-Resolution Topography of Titan Adapting the Delay/Doppler Algorithm to the Cassini RADAR Altimeter Data<small>Poggiali et al. · IEEE Transactions on Geoscience and Remote Sensing</small></div></a>
+<a class="paper" href="https://doi.org/10.1002/2016GL069679" target="_blank" rel="noopener"><time>2016</time><div>Liquid-filled canyons on Titan<small>Poggiali et al. · Geophysical Research Letters</small></div></a>
+<a class="paper" href="https://doi.org/10.1002/2013GL058618" target="_blank" rel="noopener"><time>2014</time><div>The bathymetry of a Titan sea<small>Mastrogiuseppe, Poggiali et al. · Geophysical Research Letters</small></div></a>
 </section>
 <section id="courses">
 <div class="heading"><h2>Courses</h2><span class="tag">Cornell Summer Session · 2027</span></div>
 <p>Explore how people have understood the sky, or investigate the search for life beyond Earth. Both courses are taught online asynchronously and carry three credits.</p>
 <div class="course-grid">
-<a class="course-card" href="astronomy1198.html">
+<a class="course-card" href="astronomy1198.html" target="_blank" rel="noopener">
 <svg class="course-preview" viewBox="0 0 1633 1100" role="img" aria-label="Ancient monuments beneath the night sky, Astronomy 1198" xmlns="http://www.w3.org/2000/svg"><image href="astronomy1198-flyer.webp" width="1633" height="2048"/></svg>
 <div class="course-card-text"><div class="course-heading"><div><span class="tag">ASTRONOMY 1198</span><h3>Archaeoastronomy</h3></div><svg class="sce-brand" viewBox="140 1810 820 205" role="img" aria-label="Cornell University, School of Continuing Education" xmlns="http://www.w3.org/2000/svg"><image href="astronomy1198-flyer.webp" width="1633" height="2048"/></svg></div>
 <p>Discover how societies connect the sky with monuments, calendars, navigation, and cultural meaning.</p>
 <span class="course-read">Explore the course →</span></div></a>
-<a class="course-card" href="astronomy1199.html">
+<a class="course-card" href="astronomy1199.html" target="_blank" rel="noopener">
 <svg class="course-preview" viewBox="0 0 1633 1100" role="img" aria-label="Radio telescopes beneath a galaxy, Astronomy 1199" xmlns="http://www.w3.org/2000/svg"><image href="astronomy1199-flyer.webp" width="1633" height="2048"/></svg>
 <div class="course-card-text"><div class="course-heading"><div><span class="tag">ASTRONOMY 1199 · A1199</span><h3>Are We Alone in the Universe?</h3></div><svg class="sce-brand" viewBox="140 1810 820 205" role="img" aria-label="Cornell University, School of Continuing Education" xmlns="http://www.w3.org/2000/svg"><image href="astronomy1199-flyer.webp" width="1633" height="2048"/></svg></div>
 <p>Follow the story from stars and planets to the origins of life and the search for other inhabited worlds.</p>
@@ -179,57 +175,123 @@
 </div></section>
 <section id="students">
 <h2>For students</h2>
+<div id="radar-lab">
+<h3>Different planetary radars, different uses</h3>
+<p>Radar altimetry measures elevation along a track. Synthetic aperture radar (SAR) produces images. Bistatic radar and scatterometers help us study surface properties. Passive radiometers complement these measurements by detecting naturally emitted radiation.</p>
+<p>Choose a radar mode to turn the spacecraft. Follow the signal from the dish to the surface, then see which antenna receives the echo.</p>
+<div class="rl-layout">
+<div class="rl-view">
+<svg viewBox="0 0 660 428" role="img" aria-labelledby="rl-title rl-desc" xmlns="http://www.w3.org/2000/svg">
+<title id="rl-title">Radar geometry above a planetary surface</title>
+<desc id="rl-desc">The spacecraft looks 35 degrees away from straight down and receives backscatter from a strip of terrain.</desc>
+<defs>
+ <linearGradient id="rl-space" x2=".3" y2="1"><stop stop-color="#0b1829"/><stop offset="1" stop-color="#060910"/></linearGradient>
+ <linearGradient id="rl-venus" x2=".06" y2="1"><stop stop-color="#ffcf87"/><stop offset=".16" stop-color="#c17136"/><stop offset=".55" stop-color="#7b361e"/><stop offset="1" stop-color="#28171b"/></linearGradient>
+ <radialGradient id="rl-ocean" cx=".26" cy=".26" r=".78"><stop stop-color="#8de6f9"/><stop offset=".6" stop-color="#357dc1"/><stop offset="1" stop-color="#0a203f"/></radialGradient>
+ <linearGradient id="rl-metal"><stop stop-color="#8195a9"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#91a7b9"/></linearGradient>
+ <pattern id="rl-cell" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#20446d" stroke="#8eb8e1" stroke-width=".85"/></pattern>
+ <path id="rl-limb" d="M-5 310.18 Q135 305.83 665 339.32 L665 440H-5Z"/>
+ <clipPath id="rl-clip"><use href="#rl-limb"/></clipPath>
+ <clipPath id="rl-earth"><circle r="41"/></clipPath>
+ <filter id="rl-glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="4"/></filter>
+ <g id="rl-dish"><path d="M-29 0 Q0 -29 29 0 Q0 -17 -29 0Z" fill="url(#rl-metal)" stroke="#e1f2ff" stroke-width="2"/><path d="M-23 -2 L0 10 23 -2 M0 -10V10" fill="none" stroke="#dae7f2" stroke-width="1.7"/><circle cy="10" r="3.7" fill="#ffd48a"/></g>
+</defs>
+<rect width="660" height="428" fill="url(#rl-space)"/>
+<g id="rl-stars" fill="#d4ecff"></g>
+<path d="M0 105 Q250 94 470 126" fill="none" stroke="#95b3da" opacity=".27" stroke-dasharray="4 7"/>
+<g font-family="Arial,sans-serif" fill="#e8eef6" font-size="19">
+ <text x="135" y="26" text-anchor="middle">Orbiter</text>
+ <g id="rl-globe" transform="translate(603 173)">
+ <circle r="44" fill="#6dcfff" opacity=".4" filter="url(#rl-glow)"/>
+ <circle r="41" fill="url(#rl-ocean)" stroke="#99dbff"/>
+ <g clip-path="url(#rl-earth)">
+ <path fill="#84b699" d="M-44 -22L-28 -32 -8 -32 2 -25 -8 -22 -9 -15 -18 -9 -24 -12 -27 -3 -39 -12ZM-32 11L-22 6 -13 8 -8 3 -2 12 2 21 -5 29 -12 23 -22 22 -31 26ZM11 -31L17 -16 12 -10 9 -19ZM19 18L23 12 21 24 14 29Z"/>
+ <path d="M-47 -15Q-25 -29 5 -17T47 -12M-10 2Q11 -7 40 2M-39 30Q-15 36 28 32" stroke="white" stroke-width="4" opacity=".55" fill="none"/>
+ </g></g>
+ <text x="603" y="114" text-anchor="middle">Earth</text>
+ <g id="rl-station"><path d="M0 -10L-9 -25H9Z" fill="#a5b6cc"/><use href="#rl-dish" transform="scale(.54)"/></g>
+ <text x="636" y="252" text-anchor="end" font-size="17" fill="#bcd5ea"><tspan x="636">Deep Space</tspan><tspan x="636" dy="20">Network</tspan></text>
+ <path d="M135 108V308" stroke="#c2d0e2" opacity=".74" stroke-dasharray="5 6" stroke-width="1.6"/>
+ <text x="120" y="234" text-anchor="end" fill="#bfd1e2">Nadir</text>
+ <path id="rl-angle" stroke="#ffc178" fill="none" stroke-width="2"/>
+ <g id="rl-spec" visibility="hidden">
+ <path id="rl-normal" stroke="#d3dde7" stroke-width="1.6" stroke-dasharray="5 5"/>
+ <text x="402" y="178" text-anchor="middle">Local normal</text>
+ <path id="rl-arcs" stroke="#fff" fill="none" stroke-width="2"/>
+ </g>
+ <path id="rl-beam" fill="#ffbc66" opacity=".14"/>
+ <g id="rl-ground">
+ <use href="#rl-limb" fill="url(#rl-venus)" stroke="#ffd598" stroke-width="3"/>
+ <g clip-path="url(#rl-clip)" id="rl-ridges"></g>
+ <text x="637" y="404" text-anchor="end" font-size="16" fill="#fff0da">Schematic · not to scale</text>
+ </g>
+ <ellipse id="rl-spot" fill="#ffe089" fill-opacity=".5" stroke="#ffe7b3" stroke-width="2"/>
+ <g id="rl-rays" fill="none" stroke-width="2.6" stroke-linecap="round">
+ <path id="rl-out" stroke="#ffc178"/><path id="rl-back" stroke="#7ce6ed" stroke-dasharray="6 5"/>
+ <path id="rl-out-arrow" stroke="#ffc178"/><path id="rl-back-arrow" stroke="#7ce6ed"/>
+ </g>
+ <g transform="translate(135 103)">
+ <g id="rl-craft">
+ <rect x="-67" y="-3" width="134" height="6" fill="#adbfd5"/>
+ <g stroke="#b4cde2" fill="url(#rl-cell)"><rect x="-76" y="-15" width="51" height="30"/><rect x="25" y="-15" width="51" height="30"/></g>
+ <path d="M-17 -16L-8 -24H11L18 -16V16H-17Z" fill="#df943f" stroke="#ffe2ab" stroke-width="2"/>
+ <path d="M-14 -13H14V10H-14Z" fill="#554238" stroke="#f3bf6b"/><rect x="-9" y="-9" width="18" height="15" rx="2" fill="url(#rl-metal)"/>
+ <path d="M0 15V25" stroke="#dae7f2" stroke-width="7"/><use href="#rl-dish" y="36"/>
+ </g></g>
+ <g id="rl-pulse" visibility="hidden"><circle r="10" fill="currentColor" filter="url(#rl-glow)"/><circle r="5" fill="white"/></g>
+</g>
+</svg>
+<div class="rl-key"><span>Sent</span><span>Received</span><button type="button" id="rl-replay">↻ Replay signal</button></div>
+</div>
+<div class="rl-options">
+<div role="group" aria-label="Choose a radar mode" class="rl-buttons">
+<button type="button" aria-pressed="true" data-angle="35">SAR imaging</button>
+<button type="button" aria-pressed="false" data-angle="0">Radar altimetry</button>
+<button type="button" aria-pressed="false" data-angle="50">Bistatic radar</button>
+</div>
+<div aria-live="polite" aria-atomic="true">
+<div class="rl-copy">
+<h4>What does the terrain look like?</h4>
+<p>Synthetic aperture radar (SAR) looks to the side. A rough slope scatters some energy back to the orbiter. A smooth plain can reflect most of it away and look dark.</p>
+<p>As the orbiter moves, we combine echoes from many positions, keeping track of their phase. This gives us the detail of a much longer antenna. That’s the <em>synthetic aperture</em> in SAR.</p>
+<a href="https://science.nasa.gov/mission/nisar/get-to-know-sar/" target="_blank" rel="noopener">How SAR makes an image ↗</a>
+</div>
+<div class="rl-copy" hidden>
+<h4>How high is the surface?</h4>
+<p>The dish points straight down, toward <em>nadir</em>. The orbiter times a pulse’s round trip. A hill returns the echo sooner than a valley.</p>
+<p>Multiply the travel time by the wave speed and divide by two for the one-way distance. Subtract that distance from the orbiter’s known height above a reference surface. Repeat along the orbit to draw an elevation profile.</p>
+<a href="https://eo4society.esa.int/wp-content/uploads/2025/01/Radar_Altimetry_Tutorial.pdf" target="_blank" rel="noopener">Radar Altimetry Tutorial (PDF) ↗</a><br>
+<a href="https://www.radartutorial.eu/02.basics/en/rp42.en.html" target="_blank" rel="noopener">Radartutorial · Altimeter ↗</a>
+</div>
+<div class="rl-copy" hidden>
+<h4>How smooth is the surface?</h4>
+<p>The orbiter transmits and an antenna of the Deep Space Network (DSN) listens. A smooth patch acts like a mirror. The incoming and outgoing rays make equal angles with the local normal, the line perpendicular to the surface.</p>
+<p>This is <em>specular reflection</em>. Roughness spreads the signal in more directions. The echo’s strength and polarization help us estimate roughness and electrical properties.</p>
+<a href="https://www.nasa.gov/communicating-with-missions/dsn/" target="_blank" rel="noopener">Explore NASA’s Deep Space Network ↗</a>
+</div>
+</div>
+</div>
+</div>
+<p class="rl-note">Pointing angles are measured from nadir, the direction straight down from the spacecraft. Conventional radar altimetry uses 0°. SAR and bistatic radar can use a range of pointing angles, for example 5° to 75°. On a smooth sphere, the incidence angle at the surface is also zero at nadir. When the dish looks sideways, the planet’s curvature makes the incidence angle larger than the pointing angle.</p>
+<p><strong>Who listens?</strong> In the SAR and altimetry modes shown here, the same spacecraft transmits and receives the signal (monostatic radar). In the bistatic example, the spacecraft transmits and the receiver is on Earth.</p>
+</div>
+
 <div><h3>Start with a radar echo</h3><p>In a radar image of Titan, a sea can appear almost black. Point the radar straight down at the same liquid and the echo can be exceptionally bright. What changed? Think about where a smooth surface sends the reflected signal.</p>
-<p>Compare the blue and red echoes in the <a href="#spectra">four panels</a>. How does their relative strength change with viewing angle, and how can we use their power ratio to estimate the liquid’s dielectric constant?</p><p>To start working with Cassini observations, explore <a href="https://hdl.handle.net/1813/116147">Cassini RADAR Products of Saturn’s Moon Titan</a>, a permanent collection hosted by Cornell. You can also access the <a href="https://pds-imaging.jpl.nasa.gov/volumes/radar.html">Cassini RADAR Online Data Volumes</a> through the Imaging Node of NASA’s Planetary Data System (PDS).</p><p>For guidance on the instrument and its data products, see the <a href="https://pds-imaging.jpl.nasa.gov/documentation/Cassini_RADAR_Users_Guide_2nd_Ed_191004_cmp_200421.pdf">Cassini RADAR Users Guide — September 2019 (PDF)</a>, which I coauthored.</p><p>If you’re interested in a research project, tell me what you’d like to investigate and what programming or physics experience you have.</p></div>
+<p>Compare the blue and red echoes in the <a href="#spectra">four panels</a>. How does their relative strength change with viewing angle, and how can we use their power ratio to estimate the liquid’s dielectric constant?</p><p>To start working with Cassini observations, explore <a href="https://hdl.handle.net/1813/116147" target="_blank" rel="noopener">Cassini RADAR Products of Saturn’s Moon Titan</a>, a permanent collection hosted by Cornell. You can also access the <a href="https://pds-imaging.jpl.nasa.gov/volumes/radar.html" target="_blank" rel="noopener">Cassini RADAR Online Data Volumes</a> through the Imaging Node of NASA’s Planetary Data System (PDS).</p><p>For guidance on the instrument and its data products, see the <a href="https://pds-imaging.jpl.nasa.gov/documentation/Cassini_RADAR_Users_Guide_2nd_Ed_191004_cmp_200421.pdf" target="_blank" rel="noopener">Cassini RADAR Users Guide — September 2019 (PDF)</a>, which I coauthored.</p><p>If you’re interested in a research project, tell me what you’d like to investigate and what programming or physics experience you have.</p></div>
 </section>
 </main>
 <footer id="contact"><div class="wrap">
 <div class="heading"><h2>Valerio Poggiali</h2><a href="mailto:vp226@cornell.edu">vp226@cornell.edu →</a></div>
 <p>Senior Research Associate<br>Center for Astrophysics and Planetary Science<br>Department of Astronomy, Cornell University<br>410 Space Science Building, Ithaca, NY</p>
-<div class="heading"><a href="https://astro.cornell.edu/valerio-poggiali">Cornell profile →</a><a href="#home">Back to top ↑</a></div>
+<div class="heading"><a href="https://astro.cornell.edu/valerio-poggiali" target="_blank" rel="noopener">Cornell profile →</a><a href="#home">Back to top ↑</a></div>
 <details><summary>Image credits</summary>
-<p>Second portrait · <a href="https://hayesresearchgroup.com/valerio-poggiali/">Hayes Research Group</a><br><a href="https://science.nasa.gov/photojournal/cassinis-view-of-titan-natural-color-composite/">Titan in natural color · PIA06230</a> · NASA/JPL/Space Science Institute<br><a href="https://science.nasa.gov/photojournal/titans-north/">Kraken Mare · detail from PIA17655</a> · NASA/JPL-Caltech/ASI/USGS<br>
-Ligeia Mare · <a href="https://science.nasa.gov/resource/vast-ligeia-mare-in-false-color-3/">PIA17031</a> · NASA/JPL-Caltech/ASI/Cornell<br>
-Vid Flumina · <a href="https://www.esa.int/ESA_Multimedia/Images/2016/09/Methane-flooded_canyons_on_Titan">Methane-flooded canyons on Titan</a> · NASA/JPL-Caltech/ASI</p></details>
+<p><a href="https://science.nasa.gov/photojournal/titans-north/" target="_blank" rel="noopener">Northern polar SAR mosaic · PIA17655, figure 1</a> · NASA/JPL-Caltech/ASI/USGS. Curved presentation and dive are artistic transitions.<br>Second portrait · <a href="https://hayesresearchgroup.com/valerio-poggiali/" target="_blank" rel="noopener">Hayes Research Group</a><br><a href="https://science.nasa.gov/photojournal/cassinis-view-of-titan-natural-color-composite/" target="_blank" rel="noopener">Titan in natural color · PIA06230</a> · NASA/JPL/Space Science Institute<br><a href="https://science.nasa.gov/photojournal/titans-north/" target="_blank" rel="noopener">Kraken Mare · detail from PIA17655</a> · NASA/JPL-Caltech/ASI/USGS<br>
+Ligeia Mare · <a href="https://science.nasa.gov/resource/vast-ligeia-mare-in-false-color-3/" target="_blank" rel="noopener">PIA17031</a> · NASA/JPL-Caltech/ASI/Cornell<br>
+Vid Flumina · <a href="https://www.esa.int/ESA_Multimedia/Images/2016/09/Methane-flooded_canyons_on_Titan" target="_blank" rel="noopener">Methane-flooded canyons on Titan</a> · NASA/JPL-Caltech/ASI</p></details>
 </div></footer>
 <script>
 const el=id=>document.getElementById(id);
 const motion=matchMedia('(prefers-reduced-motion: reduce)');
-const radar=document.querySelector('header figure');
-const views=Array.from(document.querySelectorAll('#research article'));
-let current=0, playing=!motion.matches, visible=false, hovering=false, radarTimer;
-function advance(step){
- current=(current+step+views.length)%views.length;
- const view=views[current], img=view.querySelector('img');
- el('planet').src=img.src;
- el('planet').alt=img.alt;
- el('sensor').textContent='0'+(current+1)+' / 03 · CASSINI SAR';
- el('caption').textContent=view.dataset.title+' →';
- el('caption').href=el('scene').href='#'+view.id;
-}
-function scheduleRadar(){
- clearInterval(radarTimer);
- el('play-icon').setAttribute('d',playing?'M2 0h3v12H2zM7 0h3v12H7z':'M1 0L12 6L1 12Z');
- el('auto').setAttribute('aria-label',playing?'Pause radar images':'Start radar images');
- el('slide-label').setAttribute('aria-live',playing?'off':'polite');
- if(playing && visible && !hovering && !document.hidden) radarTimer=setInterval(()=>advance(1),8000);
-}
-function choose(step){playing=false;scheduleRadar();advance(step)}
-el('auto').onclick=()=>{playing=!playing;scheduleRadar()};
-el('prev').onclick=()=>choose(-1);
-el('next').onclick=()=>choose(1);
-radar.onmouseenter=()=>{hovering=true;scheduleRadar()};
-radar.onmouseleave=()=>{hovering=false;scheduleRadar()};
-radar.onfocusin=e=>{if(e.target!==el('auto')){playing=false;scheduleRadar()}};
-radar.onkeydown=e=>{
- if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();choose(e.key==='ArrowLeft'?-1:1)}
-};
-motion.addEventListener('change',()=>{if(motion.matches){playing=false;scheduleRadar()}});
-document.addEventListener('visibilitychange',scheduleRadar);
-new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;scheduleRadar()}).observe(radar);
-scheduleRadar();
-
-// Only rotate portraits while the About gallery is visible.
 const gallery=document.querySelector('.portraits');
 const photo=gallery.querySelector('.portrait');
 const portraits=[
@@ -291,4 +353,5 @@ new IntersectionObserver(([entry])=>{
 },{threshold:0.5}).observe(gallery);
 
 </script>
-</body></html>
+<script src="flight.js?v=portrait8"></script></body></html>
+

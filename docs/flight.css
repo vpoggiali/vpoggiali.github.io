@@ -1,0 +1,126 @@
+#flight{height:380svh;overflow:visible;background:#030609}
+.stage{position:sticky;top:0;height:100svh;height:100dvh;overflow:hidden;isolation:isolate}
+#sky,#stars,#mist,#film,#opening,#film:after{position:absolute;inset:0;width:100%;height:100%}
+#sky{background:radial-gradient(ellipse at 77% 47%,#43261466,transparent 53%),#030609}
+#globe{position:absolute;top:50%;left:76%;width:min(83vw,136svh);transform:translate(-50%,-50%) scale(var(--zoom,1));mix-blend-mode:screen;pointer-events:none}
+#opening,.mast,.college,.bottom,#start{display:flex;align-items:center;justify-content:space-between}
+#opening{width:87%;margin:auto;flex-direction:column;align-items:stretch;padding:0 0 5svh}
+.mast{padding:24px 0;border-bottom:1px solid #ffffff35}
+.college{gap:12px;font:23px Georgia,serif;letter-spacing:-.6px}
+.college img{width:48px}
+.identity{max-width:55%;padding-bottom:2vh}
+.eyebrow,.source,#start,.chapters small{font:12px/1.5 'Courier New',monospace;text-transform:uppercase;letter-spacing:2px;color:#fac489}
+.identity h1{font:normal clamp(54px,7.7vw,150px)/1.03 Georgia,serif;letter-spacing:-.065em;margin:20px 0 26px}
+.identity p,#land p,#north p{font:clamp(17px,1.45vw,24px)/1.55 Arial,sans-serif;max-width:28em;margin:0;color:#e2e3e5;text-wrap:pretty}
+.identity blockquote{margin:28px 0 0;font:italic clamp(15px,1.23vw,21px)/1.6 Georgia,serif;color:#f4c998}
+blockquote span{white-space:nowrap}
+#start{gap:16px;color:white;letter-spacing:1.6px}
+#start b{border:1px solid #f6c99199;width:49px;height:49px;display:grid;place-items:center;border-radius:50%;font:24px Arial;color:var(--gold)}
+#start:hover b{background:#e6ae6522}
+.source{font-size:11px;color:#d7d2cc}
+#mist,#film,#land,#cloud,#skip{opacity:0}
+#mist{background:radial-gradient(ellipse at 65% 45%,#ffca78,#b26726 53%,#512408);pointer-events:none}
+#film video{width:100%;height:100%;object-fit:cover;object-position:center 61%;transform:scale(1.22)}
+#film:after{content:'';background:linear-gradient(0deg,#030609 0%,#050609aa 21%,transparent 70%)}
+#cloud,#land,#skip{position:absolute}
+#cloud{top:48%;width:100%;transform:translateY(-50%);text-align:center;text-shadow:0 2px 26px #4b210b}
+#cloud .eyebrow{color:white}
+#land{bottom:13%;left:7%;width:86%;text-shadow:0 1px 10px #000}
+#flight h2,#north h2{font:normal clamp(43px,5.5vw,100px)/1.08 Georgia,serif;letter-spacing:-.05em;margin:14px 0 20px}
+#land a,#skip{font:14px Arial;color:#ffdab0;display:inline-block;margin-top:22px}
+#skip{right:6%;bottom:5%;color:white}
+#north{background:#030609;color:white;padding:10vh 0 12vh}
+#north p{max-width:42em}
+.chapters{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
+.chapters a{position:relative;overflow:hidden;aspect-ratio:4/5}
+.chapters img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.chapters a:hover img{transform:scale(1.05)}
+.chapters a div{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:end;padding:7%;background:linear-gradient(transparent 36%,#02060bf5)}
+.chapters h3{font-size:clamp(25px,2.5vw,44px);margin-top:8px}
+.chapters small{font-size:11px;letter-spacing:1px}
+@media(max-width:960px){
+.mast{flex-direction:column;gap:12px;padding:14px 0}
+.mast nav{justify-content:center;width:100%}
+.college{font-size:20px}.college img{width:36px}
+#globe{left:81%;width:95vw}
+.identity{max-width:63%}
+}
+@media(max-width:700px) and (orientation:portrait){
+#opening{width:90%;padding-bottom:3svh}
+#globe{left:69%;top:34%;width:min(130vw,72svh)}
+.identity{margin-top:auto;max-width:100%;padding:10svh 0 4svh;background:linear-gradient(transparent,#030609cc 38%,#030609);box-shadow:0 3vh 30px #030609}
+.identity h1{font-size:10vw;margin:10px 0 14px}
+.identity p{font-size:clamp(14px,2svh,18px)}
+.identity blockquote{margin-top:14px;font-size:14px}
+.eyebrow,#start,.source{font-size:10px;letter-spacing:1px}
+#start b{width:32px;height:32px;font-size:17px}#start{gap:7px}
+.source{font-size:9px;letter-spacing:0}
+.mast nav{gap:5px 12px;font-size:12px}
+.chapters{grid-template-columns:1fr}.chapters a{aspect-ratio:1.4}
+#land{bottom:17%}
+}
+@media(max-height:560px) and (orientation:landscape){
+.mast{flex-direction:row;padding:8px 0}.mast nav{width:auto;font-size:11px;gap:8px}.college{font-size:15px}
+.identity h1{font-size:9svh;margin:6px 0}.identity p,.identity blockquote{font-size:13px;margin:4px 0}.eyebrow,#start{font-size:10px}
+#start b{width:30px;height:30px}#land p{font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){
+#flight,.stage{height:auto}.stage{position:relative}#opening{position:relative;height:100svh}#sky{height:100svh}
+#film{position:relative;height:75svh;opacity:1;overflow:hidden}#land{opacity:1;bottom:6%}#skip,#cloud{display:none}.chapters img{transition:none}
+}
+#stars{mask-image:linear-gradient(90deg,black 35%,transparent 53%)}
+@media(min-width:701px),(orientation:landscape){
+#globe{width:min(71vw,115svh);left:79%}
+.identity p{max-width:min(28em,44vw)}
+.identity h1{font-size:min(5.55vw,115px)}
+}
+@media(max-width:700px) and (orientation:portrait){#stars{opacity:.3}}
+#film video{transform:scale(1.1)}
+/* Northern polar mosaic and the descent into Ligeia. */
+#flight{height:560svh}
+#polar-scene,#surface,#abyss{position:absolute;inset:0;width:100%;height:100%}
+#polar-scene{opacity:0;background:#080a0d;overflow:hidden}
+#surface{display:block}
+#fallback-map{position:absolute;width:min(90vw,120svh);left:50%;top:50%;transform:translate(-50%,-50%);border-radius:50%;clip-path:circle(48%);object-fit:contain}
+#fallback-map[hidden]{display:none}
+#abyss{background:#030609;opacity:0;pointer-events:none}
+#land{bottom:9%;pointer-events:none}
+#land a{pointer-events:auto;font-size:12px;margin-top:12px}
+#land p{font-size:18px}
+#land h2{font-size:clamp(40px,5vw,74px);margin-bottom:12px}
+.map-note{display:block;font:10px/1.6 'Courier New',monospace;color:#d0b98e;margin-top:12px}
+#dive{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;text-shadow:0 2px 25px black;text-align:center;pointer-events:none}
+#dive h2{font-size:clamp(21px,3vw,45px)}
+body{background:#030609;color:#e2e5e7;--ink:#e2e5e7;--line:#ffffff23;--rust:#efbd7d}
+main{background:#030609}
+main p,main .tag,main .paper small{color:#b9c0c7}
+main h2,main h3{color:#f4f1ea}
+main .tag,main a,main summary{color:#efbd7d}
+main a.paper{color:#f4f1ea}
+main a.course-card{background:#10161c;color:#f4f1ea;border-color:#ffffff30}
+.course-heading h3{color:#f4f1ea}
+.sce-brand{background:#fff;border-radius:3px;padding:4px}
+.photo-controls button{color:#efbd7d}
+.photo-controls button:hover{background:#ffffff16}
+#north{padding-top:4vh}
+@media(prefers-reduced-motion:reduce){
+#flight{height:auto}.stage{height:auto;position:relative}
+#polar-scene{position:relative;height:80svh;opacity:1}#surface{height:100%}
+#mist,#cloud,#dive,#abyss,#skip{display:none}
+#land{opacity:1;bottom:4%;left:7%}
+#opening{height:100svh}#sky{height:100svh}
+}
+.credit{color:#a1aab3}
+#polar-scene{background:#030609}
+
+#surface{transform:scale(1.12);will-change:filter}
+#focus-haze{position:absolute;inset:0;opacity:0;pointer-events:none;background:linear-gradient(180deg,#f6c989 0%,#d99951 48%,#b66c2d 100%)}
+#fallback-map{border-radius:0;clip-path:none;width:100%;height:100%;object-fit:cover}
+@media(prefers-reduced-motion:reduce){#focus-haze{display:none}}
+#polar-scene{display:grid;place-items:center;container-type:size}
+#surface,#fallback-map{position:absolute;inset:auto;left:50%;top:50%;width:100%;height:100%;transform:translate(-50%,-50%) scale(1.12)}
+#fallback-map{object-fit:cover;width:max(100%,104.92cqh);height:auto;max-width:none}
+#polar-scene::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 70% 40% at 8% 95%,#030609df,transparent);pointer-events:none}
+#cloud blockquote{color:#fff9ee;font:italic clamp(16px,2.5vw,43px)/1.13 Georgia,serif;letter-spacing:-.035em;max-width:min(19em,90vw);margin:3vh auto 0;text-wrap:balance;text-shadow:0 2px 22px #642a0b99}
+#cloud blockquote span{display:block;margin-top:1.5vh;font:normal clamp(8.5px,.825vw,13.5px)/1.3 Georgia,serif;letter-spacing:.02em}
+@media(prefers-reduced-motion:reduce){#cloud{display:block;opacity:1;top:0;transform:none;position:relative;padding:5vh 0;background:#64380e}#polar-scene{margin-top:0}}
