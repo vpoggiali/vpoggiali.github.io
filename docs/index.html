@@ -10,6 +10,12 @@
 <link rel="stylesheet" href="flight.css?v=dive13">
 <link rel="stylesheet" href="radar-lab.css?v=3">
 <script defer src="radar-motion.js"></script>
+<script defer src="visitors.js"></script>
+<style>
+#contact .credits-row{display:flex;align-items:baseline;gap:8px 18px;flex-wrap:wrap;border-top:1px solid #ffffff35;padding-top:18px}
+#contact .credits-row details{flex:1 1 9rem;border:0;padding:0;min-width:0}
+#visitor-total{margin-left:auto;color:var(--gold);font:12px/1.6 'Courier New',monospace;letter-spacing:1.4px;text-transform:uppercase;white-space:nowrap}
+</style>
 </head><body id="home">
 <header id="flight">
 <div class="stage">
@@ -284,10 +290,11 @@
 <div class="heading"><h2>Valerio Poggiali</h2><a href="mailto:vp226@cornell.edu">vp226@cornell.edu →</a></div>
 <p>Senior Research Associate<br>Center for Astrophysics and Planetary Science<br>Department of Astronomy, Cornell University<br>410 Space Science Building, Ithaca, NY</p>
 <div class="heading"><a href="https://astro.cornell.edu/valerio-poggiali" target="_blank" rel="noopener">Cornell profile →</a><a href="#home">Back to top ↑</a></div>
-<details><summary>Image credits</summary>
+<div class="credits-row"><details><summary>Image credits</summary>
 <p><a href="https://science.nasa.gov/photojournal/titans-north/" target="_blank" rel="noopener">Northern polar SAR mosaic · PIA17655, figure 1</a> · NASA/JPL-Caltech/ASI/USGS. Curved presentation and dive are artistic transitions.<br>Second portrait · <a href="https://hayesresearchgroup.com/valerio-poggiali/" target="_blank" rel="noopener">Hayes Research Group</a><br><a href="https://science.nasa.gov/photojournal/cassinis-view-of-titan-natural-color-composite/" target="_blank" rel="noopener">Titan in natural color · PIA06230</a> · NASA/JPL/Space Science Institute<br><a href="https://science.nasa.gov/photojournal/titans-north/" target="_blank" rel="noopener">Kraken Mare · detail from PIA17655</a> · NASA/JPL-Caltech/ASI/USGS<br>
 Ligeia Mare · <a href="https://science.nasa.gov/resource/vast-ligeia-mare-in-false-color-3/" target="_blank" rel="noopener">PIA17031</a> · NASA/JPL-Caltech/ASI/Cornell<br>
 Vid Flumina · <a href="https://www.esa.int/ESA_Multimedia/Images/2016/09/Methane-flooded_canyons_on_Titan" target="_blank" rel="noopener">Methane-flooded canyons on Titan</a> · NASA/JPL-Caltech/ASI</p></details>
+<span id="visitor-total" hidden title="Estimated unique browsers since December 17, 2026"></span></div>
 </div></footer>
 <script>
 const el=id=>document.getElementById(id);
