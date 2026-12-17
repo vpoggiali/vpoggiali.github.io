@@ -9,7 +9,7 @@
 .college{gap:12px;font:23px Georgia,serif;letter-spacing:-.6px}
 .college img{width:48px}
 .identity{max-width:55%;padding-bottom:2vh}
-.eyebrow,.source,#start,.chapters small{font:12px/1.5 'Courier New',monospace;text-transform:uppercase;letter-spacing:2px;color:#fac489}
+.eyebrow,.source,#start,.chapter small{font:12px/1.5 'Courier New',monospace;text-transform:uppercase;letter-spacing:2px;color:#fac489}
 .identity h1{font:normal clamp(54px,7.7vw,150px)/1.03 Georgia,serif;letter-spacing:-.065em;margin:20px 0 26px}
 .identity p,#land p,#north p{font:clamp(17px,1.45vw,24px)/1.55 Arial,sans-serif;max-width:28em;margin:0;color:#e2e3e5;text-wrap:pretty}
 .identity blockquote{margin:28px 0 0;font:italic clamp(15px,1.23vw,21px)/1.6 Georgia,serif;color:#f4c998}
@@ -29,15 +29,15 @@ blockquote span{white-space:nowrap}
 #flight h2,#north h2{font:normal clamp(43px,5.5vw,100px)/1.08 Georgia,serif;letter-spacing:-.05em;margin:14px 0 20px}
 #land a,#skip{font:14px Arial;color:#ffdab0;display:inline-block;margin-top:22px}
 #skip{right:6%;bottom:5%;color:white}
-#north{background:#030609;color:white;padding:10vh 0 12vh}
+#north{background:#030609;color:white;padding:0}
 #north p{max-width:42em}
-.chapters{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
-.chapters a{position:relative;overflow:hidden;aspect-ratio:4/5}
-.chapters img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
-.chapters a:hover img{transform:scale(1.05)}
-.chapters a div{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:end;padding:7%;background:linear-gradient(transparent 36%,#02060bf5)}
-.chapters h3{font-size:clamp(25px,2.5vw,44px);margin-top:8px}
-.chapters small{font-size:11px;letter-spacing:1px}
+#research .grid{column-gap:18px}
+#research .chapter{position:relative;display:block;overflow:hidden;aspect-ratio:4/5;width:100%;margin:0 0 16px;grid-row:1/5;align-self:start}
+#research .chapter img{display:block;width:100%;height:100%;margin:0;border-radius:0;object-fit:cover;object-position:center;transition:transform .8s}
+.chapter:hover img{transform:scale(1.05)}
+.chapter small{position:absolute;inset:0;display:flex;align-items:end;padding:7%;background:linear-gradient(transparent 60%,#02060bf5);font-size:11px;letter-spacing:1px}
+#research .tag{scroll-margin-top:24px}
+@media(max-width:640px){#research .chapter{aspect-ratio:1.4}}
 @media(max-width:960px){
 .mast{flex-direction:column;gap:12px;padding:14px 0}
 .mast nav{justify-content:center;width:100%}
@@ -56,7 +56,7 @@ blockquote span{white-space:nowrap}
 #start b{width:32px;height:32px;font-size:17px}#start{gap:7px}
 .source{font-size:9px;letter-spacing:0}
 .mast nav{gap:5px 12px;font-size:12px}
-.chapters{grid-template-columns:1fr}.chapters a{aspect-ratio:1.4}
+
 #land{bottom:17%}
 }
 @media(max-height:560px) and (orientation:landscape){
@@ -66,7 +66,7 @@ blockquote span{white-space:nowrap}
 }
 @media(prefers-reduced-motion:reduce){
 #flight,.stage{height:auto}.stage{position:relative}#opening{position:relative;height:100svh}#sky{height:100svh}
-#film{position:relative;height:75svh;opacity:1;overflow:hidden}#land{opacity:1;bottom:6%}#skip,#cloud{display:none}.chapters img{transition:none}
+#film{position:relative;height:75svh;opacity:1;overflow:hidden}#land{opacity:1;bottom:6%}#skip,#cloud{display:none}#research .chapter img{transition:none}
 }
 #stars{mask-image:linear-gradient(90deg,black 35%,transparent 53%)}
 @media(min-width:701px),(orientation:landscape){
@@ -102,7 +102,7 @@ main a.course-card{background:#10161c;color:#f4f1ea;border-color:#ffffff30}
 .sce-brand{background:#fff;border-radius:3px;padding:4px}
 .photo-controls button{color:#efbd7d}
 .photo-controls button:hover{background:#ffffff16}
-#north{padding-top:4vh}
+#research{padding-top:4vh}
 @media(prefers-reduced-motion:reduce){
 #flight{height:auto}.stage{height:auto;position:relative}
 #polar-scene{position:relative;height:80svh;opacity:1}#surface{height:100%}

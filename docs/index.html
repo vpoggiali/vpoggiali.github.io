@@ -7,7 +7,7 @@
 <meta name="description" content="Planetary scientist and radar engineer at Cornell University. Research on Titan’s seas, canyons and plains using Cassini radar observations.">
 <link rel="stylesheet" href="style.css?v=panorama1">
 <link rel="stylesheet" href="courses.css?v=trim2">
-<link rel="stylesheet" href="flight.css?v=dive11">
+<link rel="stylesheet" href="flight.css?v=dive12">
 <link rel="stylesheet" href="radar-lab.css?v=3">
 <script defer src="radar-motion.js"></script>
 </head><body id="home">
@@ -33,34 +33,18 @@
 <div id="dive"><h2>Let’s dive deeper</h2></div>
 <a id="skip" href="#north">Continue to the research ↓</a>
 </div></header>
+<main class="wrap">
+<section id="research" aria-labelledby="seas-title">
 <div id="north">
-<div class="wrap"><span class="eyebrow">Cassini &nbsp; / &nbsp; Synthetic aperture radar</span>
+<span class="eyebrow">Cassini &nbsp; / &nbsp; Synthetic aperture radar</span>
 <h2 id="seas-title">Titan’s seas and rivers</h2>
 <p>What can a radar echo tell us about the liquid below? Explore the composition of Titan’s seas, its flooded canyons and the depths measured by Cassini.</p>
-<div class="chapters"><a href="#ligeia"><img src="17031.jpg" alt=""><div><small>Composition and roughness</small><h3>Ligeia Mare ↘</h3></div></a><a href="#canyons"><img src="vid-flumina.jpg" alt=""><div><small>Flooded canyons</small><h3>Vid Flumina ↘</h3></div></a><a href="#bathymetry"><img src="kraken-mare.webp" alt=""><div><small>Measuring depth</small><h3>Kraken Mare ↘</h3></div></a></div></div></div>
-<main class="wrap">
-<section id="about">
-<div class="portraits" role="region" aria-roledescription="carousel" aria-label="Photos of Valerio Poggiali">
-<img class="portrait" src="courtyard.webp" alt="Valerio seated beside an arched courtyard" width="800" height="800">
-<div class="photo-controls" hidden>
-<button id="photo-play" aria-label="Pause portrait rotation"><span aria-hidden="true"></span></button>
-<button id="photo-prev" aria-label="Previous portrait">←</button>
-<span id="photo-count" aria-live="off">1 / 4</span>
-<button id="photo-next" aria-label="Next portrait">→</button>
 </div>
-</div>
-<div><div class="tag">About me</div><h2>Listening to distant worlds</h2>
-<p>I’m a Senior Research Associate at Cornell University’s Center for Astrophysics and Planetary Science. I earned my PhD at Sapienza University of Rome in 2016.</p>
-<p>My work starts with a practical question. How much can we learn about a landscape from a radar echo? On Titan's seas, a second echo arriving just after the first can mean that a radar pulse has traveled through liquid, bounced off the seafloor and returned to the spacecraft.</p>
-<p>I develop signal processing techniques to separate closely spaced echoes and use scattering models to estimate surface roughness and dielectrical properties. I use Monte Carlo simulations to measure how uncertain those estimates are.</p>
-<div class="profilelinks"><a href="https://astro.cornell.edu/valerio-poggiali" target="_blank" rel="noopener">Cornell profile →</a><a href="#contact">Get in touch →</a></div>
-</div></section>
-<section id="research" aria-labelledby="seas-title">
 <div class="heading" style="justify-content:flex-end"><a href="#more">More on Titan ↓</a></div>
 <div class="grid">
 <article id="ligeia" data-title="Ligeia Mare">
-<img src="17031.jpg" alt="The dark surface of Ligeia Mare and its branching coastline in false color">
-<div class="tag">Ligeia Mare · Bistatic radar</div>
+<a class="chapter" href="#ligeia-summary"><img src="17031.jpg" alt="The dark surface of Ligeia Mare and its branching coastline in false color"><small>Composition and roughness</small></a>
+<div class="tag" id="ligeia-summary">Ligeia Mare · Bistatic radar</div>
 <h3>Where rivers meet the sea</h3>
 <p>Cassini sent a radio signal toward Titan and we listened from Earth. Comparing reflections across Ligeia, Kraken and Punga, we found evidence of variability in liquid composition and of methane-rich rivers mixing with seas containing more ethane. The open seas were calmer than some of the straits and river mouths.</p>
 <p>In a follow-up study led by Giancorrado Brighi, we examined seven smaller northern lakes. All the liquid bodies analyzed across these studies appeared rich in methane, with surface roughness of just a few millimeters.</p>
@@ -74,8 +58,8 @@
 <a href="https://www.nytimes.com/search?query=Titan%20Cassini%20seas&amp;startDate=20240701&amp;endDate=20241231" target="_blank" rel="noopener">Search The New York Times for 2024 coverage ↗</a></details>
 </div></article>
 <article id="canyons" data-title="Vid Flumina">
-<img src="vid-flumina.jpg" alt="Vid Flumina’s branching channels empty into Ligeia Mare on the right">
-<div class="tag">Vid Flumina · Altimetry</div>
+<a class="chapter" href="#canyons-summary"><img src="vid-flumina.jpg" alt="Vid Flumina’s branching channels empty into Ligeia Mare on the right"><small>Flooded canyons</small></a>
+<div class="tag" id="canyons-summary">Vid Flumina · Altimetry</div>
 <h3>Liquid in the canyons</h3>
 <p>From orbit, a dry channel with a smooth floor can look as dark as a river. When Cassini pointed its radar straight down over Vid Flumina, the echoes were exceptionally sharp. They came from smooth liquid surfaces 240 to 570 meters below the canyon rims.</p>
 <p>In the main channels, the liquid stood at the same level as Ligeia Mare. That match suggests the sea had flooded the lower reaches of the river system.</p>
@@ -85,8 +69,8 @@
 <a href="https://www.nytimes.com/2016/08/13/science/titan-flooded-canyons-saturn.html" target="_blank" rel="noopener">The New York Times · Flooded canyons (2016) ↗</a></details>
 </div></article>
 <article id="bathymetry" data-title="Kraken Mare">
-<img src="kraken-mare.webp" alt="Kraken Mare’s connected basins in blue and black against gold terrain in Cassini’s false-color radar mosaic">
-<div class="tag">Kraken Mare · Bathymetry</div>
+<a class="chapter" href="#bathymetry-summary"><img src="kraken-mare.webp" alt="Kraken Mare’s connected basins in blue and black against gold terrain in Cassini’s false-color radar mosaic"><small>Measuring depth</small></a>
+<div class="tag" id="bathymetry-summary">Kraken Mare · Bathymetry</div>
 <h3>Sounding Moray Sinus</h3>
 <p>In Moray Sinus, a bay of Titan’s largest sea, Cassini detected a second echo from the seabed. The delay between echoes gave us a depth of about 85 meters at the deepest point we measured.</p>
 <p>Over the main basin, we lost the bottom echo. If the liquid absorbs radar energy as it does in the bay, the sea there is more than 100 meters deep.</p>
@@ -102,6 +86,22 @@
 <a href="https://doi.org/10.1038/s41550-019-0714-2" target="_blank" rel="noopener">2019 · Small northern lakes ↗</a>
 <a href="https://doi.org/10.1029/2020JE006558" target="_blank" rel="noopener">2020 · Kraken Mare ↗</a></details>
 </div></article>
+</div></section>
+<section id="about">
+<div class="portraits" role="region" aria-roledescription="carousel" aria-label="Photos of Valerio Poggiali">
+<img class="portrait" src="courtyard.webp" alt="Valerio seated beside an arched courtyard" width="800" height="800">
+<div class="photo-controls" hidden>
+<button id="photo-play" aria-label="Pause portrait rotation"><span aria-hidden="true"></span></button>
+<button id="photo-prev" aria-label="Previous portrait">←</button>
+<span id="photo-count" aria-live="off">1 / 4</span>
+<button id="photo-next" aria-label="Next portrait">→</button>
+</div>
+</div>
+<div><div class="tag">About me</div><h2>Listening to distant worlds</h2>
+<p>I’m a Senior Research Associate at Cornell University’s Center for Astrophysics and Planetary Science. I earned my PhD at Sapienza University of Rome in 2016.</p>
+<p>My work starts with a practical question. How much can we learn about a landscape from a radar echo? On Titan's seas, a second echo arriving just after the first can mean that a radar pulse has traveled through liquid, bounced off the seafloor and returned to the spacecraft.</p>
+<p>I develop signal processing techniques to separate closely spaced echoes and use scattering models to estimate surface roughness and dielectrical properties. I use Monte Carlo simulations to measure how uncertain those estimates are.</p>
+<div class="profilelinks"><a href="https://astro.cornell.edu/valerio-poggiali" target="_blank" rel="noopener">Cornell profile →</a><a href="#contact">Get in touch →</a></div>
 </div></section>
 <section id="spectra">
 <div class="tag">Inside the data &nbsp; / &nbsp; Cassini Radio Science</div>
