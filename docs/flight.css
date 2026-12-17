@@ -9,7 +9,7 @@
 .college{gap:12px;font:23px Georgia,serif;letter-spacing:-.6px}
 .college img{width:48px}
 .identity{max-width:55%;padding-bottom:2vh}
-.eyebrow,.source,#start,.chapter small{font:12px/1.5 'Courier New',monospace;text-transform:uppercase;letter-spacing:2px;color:#fac489}
+.eyebrow,.source,#start{font:12px/1.5 'Courier New',monospace;text-transform:uppercase;letter-spacing:2px;color:#fac489}
 .identity h1{font:normal clamp(54px,7.7vw,150px)/1.03 Georgia,serif;letter-spacing:-.065em;margin:20px 0 26px}
 .identity p,#land p,#north p{font:clamp(17px,1.45vw,24px)/1.55 Arial,sans-serif;max-width:28em;margin:0;color:#e2e3e5;text-wrap:pretty}
 .identity blockquote{margin:28px 0 0;font:italic clamp(15px,1.23vw,21px)/1.6 Georgia,serif;color:#f4c998}
@@ -35,7 +35,7 @@ blockquote span{white-space:nowrap}
 #research .chapter{position:relative;display:block;overflow:hidden;aspect-ratio:4/5;width:100%;margin:0 0 16px;grid-row:1/5;align-self:start}
 #research .chapter img{display:block;width:100%;height:100%;margin:0;border-radius:0;object-fit:cover;object-position:center;transition:transform .8s}
 .chapter:hover img{transform:scale(1.05)}
-.chapter small{position:absolute;inset:0;display:flex;align-items:end;padding:7%;background:linear-gradient(transparent 60%,#02060bf5);font-size:11px;letter-spacing:1px}
+.chapter::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(transparent 60%,#02060bf5)}
 #research .tag{scroll-margin-top:24px}
 @media(max-width:640px){#research .chapter{aspect-ratio:1.4}}
 @media(max-width:960px){
