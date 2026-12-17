@@ -72,7 +72,7 @@ blockquote span{white-space:nowrap}
 @media(min-width:701px),(orientation:landscape){
 #globe{width:min(71vw,115svh);left:79%}
 .identity p{max-width:min(28em,44vw)}
-.identity h1{font-size:min(5.55vw,115px)}
+.identity h1{font-size:min(4vw,84px)}
 }
 @media(max-width:700px) and (orientation:portrait){#stars{opacity:.3}}
 #film video{transform:scale(1.1)}
