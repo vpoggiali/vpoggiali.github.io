@@ -1,6 +1,6 @@
 #students{grid-template-columns:34% minmax(0,1fr)}
 #students>h2,#radar-lab{grid-column:1/-1}
-#students>#radar-lab+div{grid-column:1/-1;border-top:1px solid var(--line);padding-top:32px;max-width:82ch}
+#students>#radar-lab+div{grid-column:1/-1;border-top:1px solid var(--line);padding-top:32px}
 #radar-lab{scroll-margin:24px;min-width:0}
 #radar-lab .rl-layout{display:grid;grid-template-columns:minmax(0,1.48fr) minmax(315px,1fr);gap:clamp(22px,3vw,44px);margin:26px 0 10px;align-items:start}
 .rl-view{background:#0a1420;border:1px solid #ffffff28;border-radius:10px;overflow:hidden}
