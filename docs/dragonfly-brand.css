@@ -21,7 +21,7 @@ header a:hover,footer a:hover{text-decoration:underline}
 footer{background:#000;border-top:5px solid var(--gold);padding-block:32px}
 footer a{gap:10px}
 section:not(.df-intro),.overview{padding:var(--space) var(--edge)}
-.df-intro{display:grid;grid-template-columns:55% 45%;background:#000;color:white;border-block:5px solid var(--gold)}
+.df-intro{display:grid;grid-template-columns:55% 45%;background:#2f3235;color:white;border-block:5px solid var(--gold)}
 .df-intro>div{padding:clamp(36px,4vw,76px) max(5vw,(100vw - 1300px)/2) clamp(36px,4vw,76px) 4vw;align-self:center}
 .df-kicker{font:500 .77rem/1.6 Orbitron,sans-serif;letter-spacing:.13em;text-transform:uppercase}
 h1 img{width:clamp(225px,21vw,340px);margin-block:30px}
@@ -42,7 +42,7 @@ h1 img{width:clamp(225px,21vw,340px);margin-block:30px}
 }
 
 .overview,.tools,.split,.photos,.zine{display:grid;grid-template-columns:1fr 1fr;gap:2rem 5vw}
-.overview{grid-template-columns:1.45fr 1fr;padding-block:calc(var(--space)*.7)}
+.overview{grid-template-columns:1fr;gap:1em;padding-block:calc(var(--space)*.7)}
 .overview p{margin:0}
 #craft,#zine{position:relative}
 #craft:before,#zine:before{content:"";position:absolute;inset:0 var(--edge) auto;border-top:1px solid var(--rule)}
@@ -90,7 +90,7 @@ header img{width:135px}
 .instrument-logo{float:right;width:clamp(100px,10vw,138px);height:auto;margin:.2em 0 .6em 1em}
 @media(max-width:560px){.instrument-logo{width:30%;margin-left:.75em}}
 
-.tools .mass{grid-column:1/-1}
+@media(min-width:851px){.tools .mass{grid-column:2}}
 .mass p{max-width:100%}
 .mass img{margin-left:clamp(1em,4vw,3em)}
 .instrument-logo[src$="dragoncam.webp"]{clip-path:ellipse(50% 50% at center)}
