@@ -145,10 +145,27 @@
     const outer = id === 'exterior';
     const s = outer ? .79 : 1;
     const keys = ['ArrowLeft','ArrowRight','Home','End'];
+    const heading = (tag,name) => outer ? name : tag+' · '+name;
+    const measure = document.createElement('canvas').getContext('2d');
+    measure.font = 'bold 32px Arial, sans-serif';
     const art = items.map(([tag,name,description,color,x,y,lx,ly,path],i)=>{
+      const label = heading(tag,name);
+      const lines = [''];
+      for (const word of label.split(' ')) {
+        const last = lines.length - 1;
+        const next = (lines[last]+' '+word).trim();
+        if (measure.measureText(next).width > 280) lines.push(word);
+        else lines[last] = next;
+      }
+      const w = Math.ceil(Math.max(...lines.map(line=>measure.measureText(line).width))) + 36;
+      const h = 38*lines.length + 22;
+      const [left,top,width,height] = box.split(' ').map(Number);
+      const clamp = (v,min,max) => Math.max(min,Math.min(max,v));
+      lx = clamp(lx,left+w*s/2+12,left+width-w*s/2-12);
+      ly = clamp(ly,top+h*s/2+12,top+height-h*s/2-12);
       const angle = Math.atan2(y-ly,x-lx);
       const tx=x-31*s*Math.cos(angle), ty=y-31*s*Math.sin(angle);
-      const w = Math.max(160,tag.length*21+40);
+
       return {
         region: '<path data-part="'+i+'" class="part" d="'+path+'" style="--accent:'+color+'"/>',
         button: `<g data-part="${i}" class="point" role="button" aria-label="${tag} — ${name}" tabindex="0" transform="translate(${x} ${y}) scale(${s})" style="--accent:${color}">
@@ -157,8 +174,8 @@
           <path d="M${lx} ${ly}L${tx} ${ty}" stroke="#000" stroke-width="${9*s}"/>
           <path d="M${lx} ${ly}L${tx} ${ty}" stroke="currentColor" stroke-width="${5*s}"/>
           <path transform="translate(${tx} ${ty}) rotate(${angle*180/Math.PI}) scale(${s})" fill="currentColor" d="M6 0L-23 -14L-17 0L-23 14Z"/>
-          <g transform="translate(${lx} ${ly}) scale(${s})"><rect x="${-w/2}" y="-33" width="${w}" height="66" rx="9" fill="#080a0c" stroke="currentColor" stroke-width="2"/>
-          <text y="11" fill="currentColor" font-size="34" font-weight="600" text-anchor="middle">${tag}</text></g></g>`
+          <g transform="translate(${lx} ${ly}) scale(${s})"><rect x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx="9" fill="#080a0c" stroke="currentColor" stroke-width="2"/>
+          <text fill="currentColor" font-family="Arial, sans-serif" font-size="32" font-weight="bold" text-anchor="middle">${lines.map((line,j)=>`<tspan x="0" y="${11+(j-(lines.length-1)/2)*38}">${line}</tspan>`).join(' ')}</text></g></g>`
       };
     });
     svg.insertAdjacentHTML('beforeend',['region','button','arrow'].map(key=>art.map(item=>item[key]).join('')).join(''));
@@ -176,7 +193,7 @@
           if(kind==='point')node.setAttribute('aria-pressed',String(i===index));
         });
       }
-      nameEl.textContent=outer?name:tag+' · '+name;
+      nameEl.textContent=heading(tag,name);
       nameEl.style.color=color;
       copy.textContent=description;
       count.textContent=(index+1)+' / '+items.length;
