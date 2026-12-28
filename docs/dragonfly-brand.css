@@ -138,7 +138,7 @@ header a:focus-visible{outline-color:var(--gold)}
  header nav a{display:flex;align-items:center;min-height:40px}
 }
 @media(max-width:800px){
- header nav{display:grid;grid-template-columns:repeat(4,auto);gap:2px 8px;font-size:14px;border-top:1px solid #ffffff52;padding-top:6px}
+ header nav{display:grid;grid-template-columns:repeat(3,auto);gap:2px 8px;font-size:14px;border-top:1px solid #ffffff52;padding-top:6px}
 }
 @media(max-width:510px){
  header nav{grid-template-columns:repeat(2,1fr)}
