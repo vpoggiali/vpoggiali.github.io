@@ -15,6 +15,24 @@
 #contact .credits-row{display:flex;align-items:baseline;gap:8px 18px;flex-wrap:wrap;border-top:1px solid #ffffff35;padding-top:18px}
 #contact .credits-row details{flex:1 1 9rem;border:0;padding:0;min-width:0}
 #visitor-total{margin-left:auto;color:var(--gold);font:12px/1.6 'Courier New',monospace;letter-spacing:1.4px;text-transform:uppercase;white-space:nowrap}
+
+#site-sections{gap:clamp(14px,calc(3vw - 24px),34px);flex-wrap:wrap;justify-content:flex-end}
+#site-sections a,.mast .college{white-space:nowrap}
+#section-toggle{display:none}
+@media(max-width:1340px) and (min-width:961px){
+ .mast{flex-direction:column;padding:14px 0;gap:14px}
+ #site-sections{width:100%;justify-content:space-between;font-size:14px;gap:8px}
+}
+@media(max-width:960px){
+ .mast{position:relative;z-index:3;flex-direction:row;flex-wrap:wrap;gap:6px}
+ #site-sections{width:100%;justify-content:center;gap:6px 14px;font-size:14px}
+ .mast.enhanced #section-toggle{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 6px;color:white;background:none;border:0;font:16px Arial,sans-serif;cursor:pointer}
+ #section-toggle span{color:var(--gold)}
+ .mast.enhanced #site-sections{display:none;position:absolute;top:100%;left:0;background:#060b10;border:1px solid #ffffff35;padding:8px 12px;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 10px;max-height:calc(100svh - 90px);overflow:auto}
+ .mast.enhanced #section-toggle[aria-expanded=true]+nav{display:grid}
+ #site-sections a{display:flex;align-items:center;min-height:44px;white-space:normal}
+}
+@media(max-width:390px){.mast .college{font-size:16px;gap:6px}.mast .college img{width:30px}}
 </style>
 <link rel="stylesheet" href="dragonfly.css?v=2">
 </head><body id="home">
@@ -24,7 +42,19 @@
 <div id="mist"></div>
 <div id="opening">
 <div class="mast"><a href="https://astro.cornell.edu/valerio-poggiali" class="college" target="_blank" rel="noopener"><img src="seal.svg" alt="">Cornell University</a>
-<nav><a href="#about">About</a><a href="#research">Research</a><a href="#papers">Publications</a><a href="#courses">Courses</a><a href="#students">Students</a><a href="#contact">Contact</a></nav></div>
+<button id="section-toggle" type="button" aria-expanded="false" aria-controls="site-sections">Menu <span aria-hidden="true">☰</span></button>
+<nav id="site-sections" aria-label="Main navigation">
+<a href="#about">About</a>
+<a href="#research">Research</a>
+<a href="#spectra">Bistatic radar</a>
+<a href="#more">More on Titan</a>
+<a href="#dragonfly">Dragonfly</a>
+<a href="#worlds">Beyond Titan</a>
+<a href="#papers">Publications</a>
+<a href="#courses">Courses</a>
+<a href="#students">Students</a>
+<a href="#contact">Contact</a>
+</nav></div>
 <div class="identity">
 <span class="eyebrow">Planetary scientist &amp; radar engineer</span>
 <h1>Valerio Poggiali, PhD</h1>
@@ -342,6 +372,24 @@ Vid Flumina · <a href="https://www.esa.int/ESA_Multimedia/Images/2016/09/Methan
 <span id="visitor-total" hidden title="Estimated unique browsers since December 17, 2026"></span></div>
 </div></footer>
 <script>
+(()=>{
+ const toggle=document.getElementById('section-toggle'), mast=toggle.parentElement;
+ const open=()=>toggle.getAttribute('aria-expanded')==='true';
+ function setMenu(show){
+   toggle.setAttribute('aria-expanded',String(show));
+   toggle.querySelector('span').textContent=show?'×':'☰';
+ }
+ toggle.addEventListener('click',()=>setMenu(!open()));
+ document.addEventListener('click',event=>{
+   if(open()&&!toggle.contains(event.target))setMenu(false);
+ });
+ document.addEventListener('keydown',event=>{
+   if(event.key==='Escape'&&open()){setMenu(false);toggle.focus();}
+ });
+ mast.addEventListener('focusout',event=>{if(event.relatedTarget&&!mast.contains(event.relatedTarget))setMenu(false)});
+ matchMedia('(max-width:960px)').addEventListener('change',()=>setMenu(false));
+ mast.classList.add('enhanced');
+})();
 const el=id=>document.getElementById(id);
 const motion=matchMedia('(prefers-reduced-motion: reduce)');
 const gallery=document.querySelector('.portraits');
