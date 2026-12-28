@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-48 -52 1096 520" width="1096" height="520" font-family="Arial, sans-serif" font-size="31" fill="#f5f6f7">
+<title>Dragonfly’s planned cruise from Earth to Titan</title>
+<desc>After launch Dragonfly loops around the Sun, makes a deep-space maneuver, and returns to Earth for a gravity assist that sends it outward to Titan.</desc>
+<defs>
+<radialGradient id="sun"><stop stop-color="#ffcc54" stop-opacity=".45"/><stop offset="1" stop-color="#ffb200" stop-opacity="0"/></radialGradient>
+<path id="arrow" d="M-13-10 15 0-13 10-8 0Z"/>
+</defs>
+<g fill="none" stroke="#59626f" stroke-width="2" stroke-dasharray="7 8">
+<circle cx="139" cy="175" r="86"/><circle cx="139" cy="175" r="138"/>
+<circle cx="139" cy="175" r="446"/><circle cx="139" cy="175" r="776"/>
+</g>
+<g fill="#acb6c1" font-size="28">
+<text x="569" y="391">Jupiter’s orbit</text><text x="806" y="423">Saturn’s orbit</text>
+</g>
+<circle cx="139" cy="175" r="54" fill="url(#sun)"/><circle cx="139" cy="175" r="15" fill="#ffcc54"/>
+<text x="164" y="185" fill="#ffd575">Sun</text>
+<g fill="none" stroke-width="6" stroke-linecap="round">
+<path stroke="#73befa" d="M53 158 C34 249 123 340 236 335 C348 332 417 273 418 188 C418 96 326 24 220 33 C102 43 22 137 77 236"/>
+<path stroke="#fdb71a" d="M77 236 C184 397 593 344 913 97"/>
+</g>
+<g fill="#73befa"><use href="#arrow" transform="translate(196 334) rotate(5)"/><use href="#arrow" transform="translate(298 41) rotate(195)"/></g>
+<g fill="#fdb71a"><use href="#arrow" transform="translate(473 313) rotate(-12)"/><use href="#arrow" transform="translate(759 199) rotate(-29)"/></g>
+<g stroke-width="2.5" fill="none">
+<path stroke="#73befa" d="M53 158L12 92V44M418 188L467 123H497"/>
+<path stroke="#fdb71a" d="M77 236L3 302V381M913 97L964 45V20"/>
+</g>
+<g fill="#0b0d12" stroke-width="6" stroke="#73befa">
+<circle cx="53" cy="158" r="10"/><path d="M418 174L432 188L418 202L404 188Z"/>
+<circle cx="77" cy="236" r="11" stroke="#fdb71a"/><circle cx="913" cy="97" r="11" stroke="#fdb71a"/>
+</g>
+<g font-weight="bold" stroke="black" stroke-width="8" paint-order="stroke">
+<text x="-26" y="23">1  Launch</text>
+<text x="510" y="115">2  Deep-space<tspan x="545" dy="36">maneuver</tspan></text>
+<text x="-26" y="425">3  Earth gravity assist</text>
+<text x="789" y="0">4  Titan arrival</text>
+</g></svg>
