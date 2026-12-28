@@ -96,3 +96,32 @@ header img{width:135px}
 .instrument-logo[src$="dragoncam.webp"]{clip-path:ellipse(50% 50% at center)}
 .instrument-logo[src$="dragmet.png"]{clip-path:ellipse(44.5% 48.5% at 49% 50%)}
 @media(max-width:560px){.mass img{margin-left:.75em}}
+
+/* Interactive payload views */
+.df-explore{margin-top:48px;border-top:1px solid var(--rule);padding-top:36px}
+.df-views{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(22px,3vw,48px);margin-top:28px}
+.df-views figure{min-width:0;border-block:1px solid var(--rule)}
+.df-bar{display:flex;align-items:center;gap:10px;padding:12px 0}
+.df-bar .df-kicker{margin-right:auto;color:var(--gold)}
+.df-bar output{font:14px monospace;white-space:nowrap}
+.df-bar button{color:white;background:#111;border:1px solid #70757b;border-radius:50%;width:42px;height:42px;flex:none;font:22px Arial;cursor:pointer}
+.df-bar button:is(:focus-visible,:hover){background:var(--gold);color:black}
+.df-views svg{display:block;width:100%;height:auto;background:radial-gradient(ellipse at center,#292c30,#08090b);border-radius:5px;overflow:hidden}
+.df-views image{filter:grayscale(1) brightness(.77)}
+#df-exterior image{filter:saturate(.4) brightness(.84)}
+.df-views [data-part]{cursor:pointer;touch-action:manipulation}
+.df-views .part{fill:var(--accent);stroke:var(--accent);stroke-linejoin:round;stroke-width:7;opacity:0;pointer-events:all}
+.df-views .part.on{opacity:1;fill-opacity:.62;stroke-width:4}
+.df-views .ring{fill:#050505d9;stroke:white;stroke-width:3}
+.df-views .pin{fill:white}
+.df-views .on .ring{stroke:var(--accent);stroke-width:5}
+.df-views .on .pin{fill:var(--accent)}
+.df-views .point:focus-visible{outline:none}
+.df-views .point:focus-visible circle:first-child{stroke:white;stroke-width:4;stroke-dasharray:7 5}
+.df-views .pointer{pointer-events:none;opacity:0}
+.df-views .pointer.on{opacity:1}
+.df-readout{padding:20px 0;min-height:13em;font-size:17px}
+.df-readout h4{margin:0 0 10px;font-size:clamp(20px,1.7vw,25px);line-height:1.25;font-weight:400}
+@media(prefers-reduced-motion:no-preference){.df-views .part,.df-views .pointer{transition:opacity .16s}}
+@media(max-width:850px){.df-views{grid-template-columns:1fr}.df-readout{min-height:12em}}
+@media(max-width:420px){.df-bar{gap:6px}.df-bar .df-kicker{letter-spacing:.07em}}
