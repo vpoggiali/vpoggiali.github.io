@@ -6,8 +6,10 @@
 .df-craft{display:block;max-width:100%;width:460px;height:auto;margin:auto;overflow:visible}
 .df-link .df-label{display:inline-block;margin-top:14px;letter-spacing:1px}
 .df-link:focus-visible{outline:2px solid #efbd7d;outline-offset:6px}
+.df-disc{transition:opacity .3s ease}
 @keyframes df-spin{to{transform:rotate(360deg)}}
 @media(prefers-reduced-motion:no-preference){
+.df-link:is(:hover,:focus-visible,:active) .df-disc{opacity:.36}
 .df-link:is(:hover,:focus-visible,:active) .blade{transform-origin:0 0;transform-box:view-box;animation:df-spin .65s linear infinite}
 .df-link:is(:hover,:focus-visible,:active) .blade.reverse{animation-direction:reverse}
 .df-link .df-craft{transition:transform .45s ease}
